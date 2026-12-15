@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ramzan Ullah · Senior Mobile Application Developer</title>
+<meta name="description" content="Ramzan Ullah builds Android and Flutter apps for marketplaces, ride booking and business. Eight years, based in Dhaka.">
+<meta name="theme-color" content="#e6eee9">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e6eee9;--card:#f7faf8;--ink:#10241b;--soft:#4a6055;--line:#c5d4cb;--go:#0a6a45;--sun:#f2b134;--night:#0f2a20}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Rubik,system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;min-height:60px;gap:16px}
+nav a{text-decoration:none;padding:10px 0}
+nav .name{font-weight:600}
+nav div div{display:flex;gap:24px}
+h1,h2,h3{font-weight:600;line-height:1.12;text-wrap:balance;margin:0}
+h1{font-size:clamp(38px,6vw,64px);letter-spacing:-.025em}
+h2{font-size:clamp(28px,3.6vw,40px);letter-spacing:-.02em;margin-bottom:28px}
+h3{font-size:21px}
+p{margin:0;max-width:62ch}
+.hero{display:grid;grid-template-columns:1fr 330px;gap:72px;align-items:center;padding:64px 0 80px}
+.hero p{margin:22px 0 30px;font-size:19px;color:var(--soft)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:16px;border:1.5px solid var(--ink);text-decoration:none;font-weight:500}
+.btn.go{background:var(--go);border-color:var(--go);color:#fff}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.phone{background:#0b1612;border-radius:46px;padding:11px;box-shadow:0 30px 60px -28px #0f2a2099}
+.screen{position:relative;height:610px;border-radius:36px;overflow:hidden;background:linear-gradient(170deg,#1c5a42,#0f2a20 62%);color:#fff;padding:16px 18px}
+.status{display:flex;justify-content:space-between;font-size:13px;font-weight:500;padding:0 8px 22px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 8px;align-items:start}
+.grid button{all:unset;cursor:pointer;text-align:center;font-size:12.5px;line-height:1.25;border-radius:16px;padding:4px 0}
+.grid button:focus-visible{outline:3px solid var(--sun)}
+.grid button:hover .ico{transform:translateY(-3px)}
+.ico{display:grid;place-items:center;width:62px;height:62px;margin:0 auto 7px;border-radius:16px;background:#fff;object-fit:cover;transition:transform .15s}
+.ico.txt{background:var(--sun);color:var(--night);font-weight:600;font-size:26px}
+.hint{position:absolute;inset:auto 18px 24px;text-align:center;font-size:13.5px;color:#cfe2d8}
+.app{position:absolute;inset:0;background:var(--card);color:var(--ink);padding:18px 22px;display:flex;flex-direction:column;gap:14px;overflow:auto}
+.app[hidden]{display:none}
+.app button{all:unset;cursor:pointer;font-weight:500;color:var(--go);min-height:44px;display:flex;align-items:center}
+.app button:focus-visible{outline:3px solid var(--sun)}
+.app .ico{margin:0}
+.app p{font-size:15.5px;line-height:1.55}
+.app small,.apps small{color:var(--soft);font-size:14.5px;display:block}
+.app a{color:var(--go);font-weight:500;margin-top:auto;padding:12px 0}
+section{padding:72px 0;border-top:1px solid var(--line)}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px 48px;margin:0;padding:0;list-style:none}
+.apps li{display:grid;grid-template-columns:62px 1fr;gap:4px 18px;align-content:start}
+.apps .ico{grid-row:span 2;margin:0}
+.apps p{font-size:16px;margin-top:8px}
+.apps a{color:var(--go);font-weight:500;display:inline-block;padding:8px 0}
+.lead li{grid-template-columns:62px 1fr}
+dl{display:grid;grid-template-columns:270px 1fr;margin:0}
+dt,dd{padding:16px 0;border-top:1px solid var(--line);margin:0}
+dt{font-weight:500}dd{color:var(--soft)}
+dt:first-of-type,dt:first-of-type+dd{border-top:0;padding-top:0}
+.jobs dd b{color:var(--ink);font-weight:600;display:block}
+.end{background:var(--night);color:#fff;border:0}
+.end .btn{border-color:#fff}.end .btn.go{border-color:var(--sun);background:var(--sun);color:var(--night)}
+.end p{color:#cfe2d8;margin:0 0 28px}
+.foot{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:48px;color:#cfe2d8}
+.foot a{padding:8px 0}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:48px;padding-top:40px}.phone{width:min(330px,100%);margin-inline:auto}dl{grid-template-columns:1fr}dd,dt:first-of-type+dd{border:0;padding:0 0 18px}dt{padding-bottom:4px}nav div div{gap:16px;font-size:15px}section{padding:56px 0}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="name" href="#top">Ramzan Ullah</a><div><a href="#apps">Apps</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <h1>I build Android and Flutter apps people use every day.</h1>
+    <p>I'm Ramzan Ullah, a Senior Mobile Application Developer in Dhaka. For eight years I've worked on marketplaces, ride booking, point of sale and money transfer, from the first screen to fixing what breaks in production.</p>
+    <div class="btns"><a class="btn go" href="mailto:ramzantingku@gmail.com">Email me</a><a class="btn" href="#apps">See the apps</a></div>
+  </div>
+  <div class="phone"><div class="screen">
+    <div class="status" aria-hidden="true"><span id="clock">9:41</span><span>Dhaka</span></div>
+    <div class="grid" id="grid"></div>
+    <div class="hint">Tap an app to see what I did</div>
+    <div class="app" id="app" hidden></div>
+  </div></div>
+</div>
+
+<section id="apps"><div class="wrap">
+  <h2>Apps I've worked on</h2>
+  <ul class="apps" id="list"><li data-name="Sheba.xyz"><img class="ico" src="https://play-lh.googleusercontent.com/0HL8-_cO_Ky3HgiucUT_hNndztfXq0MZ8g57h7y7Ddg1HK3hh9gdo-KZQHch8ALpJGNMzrXrT1vjGH9b7AEGE1s=w240-h240" alt="" loading="lazy"><div><h3>Sheba.xyz</h3><small>Home services marketplace</small><p>I worked on ordering, cart and checkout, pricing, payments, bookings, vouchers and ratings, in both the native Android and Flutter apps.</p><a href="https://play.google.com/store/apps/details?id=xyz.sheba.customersapp">View on Google Play</a></div></li>
+<li data-name="Shuttle"><img class="ico" src="https://play-lh.googleusercontent.com/yCT9aqyO4Y-jzGhd1kOdYEXpEckte367D5imCKJx73CYMfoi486Zi-VA3r7RPYovxS9DrDc_onpudiIh9mWt=w240-h240" alt="" loading="lazy"><div><h3>Shuttle</h3><small>Daily commute booking</small><p>I worked on the booking journey for riders and companies, merging apps into one, payments, ride tracking and trip history.</p><a href="https://play.google.com/store/apps/details?id=com.easytransport.shuttle">View on Google Play</a></div></li>
+<li data-name="Entrez"><span class="ico txt" aria-hidden="true">E</span><div><h3>Entrez</h3><small>Service marketplace and logistics</small><p>I build Flutter features: live order updates, API and location work, releases and production fixes.</p></div></li>
+<li data-name="sPro"><img class="ico" src="https://play-lh.googleusercontent.com/vXplWYMNs1A55c_sT8KLKLffmZ-CCiNQtkGcm_J8ezj2eKCcfmXdrpA9pr6i0bEgGBhzE5qzMysVRmDwI5QvgsU=w240-h240" alt="" loading="lazy"><div><h3>sPro</h3><small>For service providers</small><p>I worked on the job flows that connect Sheba&#x27;s service providers with their customers.</p><a href="https://play.google.com/store/apps/details?id=xyz.sheba.resource">View on Google Play</a></div></li>
+<li data-name="sManager"><img class="ico" src="https://play-lh.googleusercontent.com/7M-bVGMFoQi8AjxG8jbH2SHELHelRLdp-_bKZpmxNJP7IAYKHk-H40xE4SMzaVepTqVmIGKw0cm8LnoNoAJTtw=w240-h240" alt="" loading="lazy"><div><h3>sManager</h3><small>Point of sale and business tools</small><p>I worked on point of sale, order handling and day-to-day business features for shop owners.</p><a href="https://play.google.com/store/apps/details?id=xyz.sheba.managerapp">View on Google Play</a></div></li>
+<li data-name="Bondhu"><img class="ico" src="https://play-lh.googleusercontent.com/qQ4_lP-VJ2854H8Tp61RVxdxk3UTi19oC0dM1s5iF81vrJrqf4H-fXLqTTQyKBAXl0beJdDmTCKK8ofzeu4UzEg=w240-h240" alt="" loading="lazy"><div><h3>Bondhu</h3><small>Digital services and reselling</small><p>I worked on mobile top-up, service referrals and everyday transactions.</p><a href="https://play.google.com/store/apps/details?id=xyz.sheba.bondhu">View on Google Play</a></div></li>
+<li data-name="REMITnGO"><img class="ico" src="https://play-lh.googleusercontent.com/Ol7lmH8RHYErtLKh_GcUFiiyEG-EWVE9QjXpCtoOFlWpAdGJyXp2a22vreC3ClM32d95f_vAkSY-4F7FIJyF=w240-h240" alt="" loading="lazy"><div><h3>REMITnGO</h3><small>International money transfer</small><p>Send money abroad, manage recipients, track transfers and choose how they are paid out.</p><a href="https://play.google.com/store/apps/details?id=com.remitngo.bsel">View on Google Play</a></div></li>
+<li data-name="Agritech"><img class="ico" src="https://play-lh.googleusercontent.com/ieERf1QyT-eVY1Ijzsh1ASvmf7BEll37jhhfEkWcyzPYV79ftjKJWKaHAlZzQYN-DHO-6WYDqPpl8GfS0WZ3zQ=w240-h240" alt="" loading="lazy"><div><h3>Agritech</h3><small>Farm monitoring</small><p>Follow farm sensors, crop conditions and irrigation.</p><a href="https://play.google.com/store/apps/details?id=com.nodesdigitalbd.agritech">View on Google Play</a></div></li>
+<li data-name="Quran with Maryam"><img class="ico" src="https://play-lh.googleusercontent.com/Xyz-mZZKw6qTF1M4SoWI0U4QzooFQ-NpS82Sn2ha_NJq6NnA-aVrcA9mD-oKnRBkw_iZTdHoXTyhIFtUAOw4nA=w240-h240" alt="" loading="lazy"><div><h3>Quran with Maryam</h3><small>Recitation and reading</small><p>Recitations, translations, bookmarks and reading progress.</p><a href="https://play.google.com/store/apps/details?id=com.app.quran_with_maryam">View on Google Play</a></div></li>
+<li data-name="Orca Marine"><img class="ico" src="https://play-lh.googleusercontent.com/OcS5v6od2jP9v6Qu6wM20wwNkn7-K6wc0mKeXyFGj942V1B-UGcyl53AObtk1wZkESil-XOJ2qYkxWfRIpXunQ=w240-h240" alt="" loading="lazy"><div><h3>Orca Marine</h3><small>Marine surveys</small><p>Survey and inspection work for ships and container vessels.</p><a href="https://play.google.com/store/apps/details?id=com.nodesdigitalbd.orcamarine">View on Google Play</a></div></li></ul>
+</div></section>
+
+<section><div class="wrap">
+  <h2>My own app</h2>
+  <p>TaskFlow is a team board I build on my own time. Its mobile app is written in React Native with Expo: hold a ticket to drag it between columns, take a photo to attach it, get a push when someone mentions you. It shares its rules and types with the web app and the server.</p>
+  <div class="btns" style="margin-top:26px"><a class="btn" href="https://github.com/RamzanTingku/taskflow/tree/main/apps/mobile">Read the mobile code</a><a class="btn" href="https://taskflow-ramzan.vercel.app">Open the web demo</a></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>What I work with</h2>
+  <dl>
+    <dt>Android and cross-platform</dt><dd>Kotlin, Java, Android SDK, Flutter, Dart, Flutter Web</dd>
+    <dt>Architecture and state</dt><dd>MVVM, Clean Architecture, MVP, BLoC, Provider, Riverpod, GetX</dd>
+    <dt>Data and offline</dt><dd>Room, SQLite, Hive, local persistence, offline workflows</dd>
+    <dt>APIs and backend</dt><dd>REST, WebSockets, Firebase, Firestore, Spring Boot</dd>
+    <dt>Maps and location</dt><dd>Google Maps, geofencing, route lines, vehicle tracking</dd>
+    <dt>Device and platform</dt><dd>Push notifications, payments, deep links, Bluetooth printing, audio and video calls</dd>
+    <dt>Quality and release</dt><dd>Crashlytics, Sentry, unit and integration tests, CI/CD, Jenkins, Azure DevOps, SonarQube</dd>
+  </dl>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Where I've worked</h2>
+  <dl class="jobs"><dt>Oct 2023 to now</dt><dd><b>Project Lead and Senior Mobile Developer, Pounce (Entrez)</b>Flutter features for a service marketplace and logistics platform, from API work to releases and production support.</dd>
+<dt>Oct 2022 to Oct 2023</dt><dd><b>Lead Mobile Application Developer, Shuttle</b>Ride booking for riders and companies, app unification, partner app features, payments and ride tracking.</dd>
+<dt>Jun to Sep 2022</dt><dd><b>Senior Mobile Application Developer, contract, Nagad</b>Auditing apps, user-reported issues and moving native code to Flutter.</dd>
+<dt>Sep 2018 to Jun 2022</dt><dd><b>Mobile Developer, then Lead, Sheba.xyz</b>Android and Flutter apps for customers, service providers and businesses. Led mobile development of the marketplace at the end.</dd>
+<dt>May to Sep 2018</dt><dd><b>Junior App Developer, Nextdot Bangladesh</b>Android features and support.</dd></dl>
+</div></section>
+</main>
+<section class="end" id="contact"><div class="wrap">
+  <h2>Have an app to build or rescue?</h2>
+  <p>I'm open to Android and Flutter roles. Email is the quickest way to reach me.</p>
+  <div class="btns"><a class="btn go" href="mailto:ramzantingku@gmail.com">ramzantingku@gmail.com</a><a class="btn" href="tel:+8801924784038">+880 1924-784038</a></div>
+  <div class="foot"><a href="https://github.com/RamzanTingku">GitHub</a><a href="https://www.linkedin.com/in/ramzan-ullah-7617a7402/">LinkedIn</a></div>
+</div></section>
+<script>
+// The phone is a second way into the list below, so the page still works without it.
+const items=[...document.querySelectorAll('#list li')],grid=document.getElementById('grid'),app=document.getElementById('app');
+let from;
+items.forEach(li=>{
+  const b=document.createElement('button');
+  b.append(li.querySelector('.ico').cloneNode(true),li.dataset.name);
+  b.onclick=()=>{from=b;const back=document.createElement('button');back.textContent='‹ Home screen';back.onclick=close;
+    app.replaceChildren(back,li.querySelector('.ico').cloneNode(true),...[...li.querySelector('div').childNodes].map(n=>n.cloneNode(true)));
+    grid.inert=true;app.hidden=false;back.focus()};
+  grid.append(b)});
+function close(){app.hidden=true;grid.inert=false;from&&from.focus()}
+app.addEventListener('keydown',e=>e.key==='Escape'&&close());
+document.getElementById('clock').textContent=new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Dhaka'});
+</script>
+</body></html>
