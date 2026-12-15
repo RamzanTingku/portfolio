@@ -11,3 +11,5 @@ python3 src/build.py
 ```
 
 Every push to `main` is published by GitHub Pages.
+
+Publishing, undoing and fixing problems: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
