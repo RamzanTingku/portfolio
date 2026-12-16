@@ -18,6 +18,18 @@ function clock(s) {
   const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), x = s % 60;
   return (h ? `${h}:${String(m).padStart(2, '0')}` : m) + ':' + String(x).padStart(2, '0');
 }
+// Wording and symbols that differ between the two designs; v2.css shows one of each.
+const two = (v1, v2) => `<span class="only-v1">${v1}</span><span class="only-v2">${v2}</span>`;
+function spell(s) {
+  s = Math.round(s);
+  const n = (x, word) => `${x} ${word}${x === 1 ? '' : 's'}`;
+  return s < 60 ? n(s, 'second') : s < 3600 ? n(Math.round(s / 60), 'minute') : `${Math.floor(s / 3600)} h ${Math.round((s % 3600) / 60)} min`;
+}
+const ICONS = {
+  '❚❚': 'M6 3.5v9M10 3.5v9', '■': 'M4 4h8v8H4z', '▶': 'M5 3.500v9l7-4.500z', '↻': 'M13 8a5 5 0 1 1-1.500-3.600M13 2.500v3h-3',
+  '✕': 'm4 4 8 8M12 4l-8 8', '⤓': 'M8 2.500v8M4.500 7.500 8 11l3.500-3.500M3 13.500h10', '↗': 'M2 4.500h4.500L8 6h6v7H2z',
+};
+const sym = (c) => two(c, `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="display:block" aria-hidden="true"><path d="${ICONS[c]}"/></svg>`);
 const site = (d) => (d.extractor || (() => { try { return new URL(d.url).hostname.replace(/^www\./, ''); } catch { return ''; } })());
 
 // ---------- api ----------
@@ -43,7 +55,7 @@ $('#probe-form').addEventListener('submit', async (e) => {
   const url = $('#url').value.trim();
   const btn = $('#probe-btn');
   btn.disabled = true;
-  out.innerHTML = `<div class="notice loading"><i></i>Probing ${esc(new URL(url).hostname)} …</div>`;
+  out.innerHTML = `<div class="notice loading"><i></i><span>${two('Probing', 'Looking at')} ${esc(new URL(url).hostname)} …</span></div>`;
   try {
     state.probe = await api('/api/probe', { body: { url } });
     state.probe.kind === 'playlist' ? renderPlaylist(state.probe) : renderVideo(state.probe);
@@ -71,7 +83,7 @@ function renderVideo(v) {
         <p class="by">${esc(v.extractor)} · ${esc(v.uploader || 'unknown')} · ${clock(v.duration)}</p>
         <h3>${esc(v.title)}</h3>
         ${qualityChips(v.qualities, 'q')}
-        <button class="go" type="submit">Siphon it →</button>
+        <button class="go" type="submit">${two('Siphon it →', 'Download')}</button>
       </form>
     </article>`;
   $('#grab').addEventListener('submit', async (e) => {
@@ -96,7 +108,7 @@ function renderPlaylist(p) {
           <span class="n">${String(i + 1).padStart(3, '0')}</span>
           <span class="t">${esc(e.title || e.url)}</span><span class="n">${clock(e.duration)}</span></label></li>`).join('')}
       </ul>
-      <footer>${qualityChips(qs, 'q')}<button class="go" type="submit">Queue selected →</button></footer>
+      <footer>${qualityChips(qs, 'q')}<button class="go" type="submit">${two('Queue selected →', 'Download selected')}</button></footer>
     </form>`;
   $('#all').addEventListener('change', (e) => out.querySelectorAll('[name=pick]').forEach((c) => (c.checked = e.target.checked)));
   $('#grab').addEventListener('submit', async (e) => {
@@ -125,7 +137,7 @@ const tpl = $('#row-tpl');
 const rowEls = new Map();
 
 function opsFor(d) {
-  const b = (a, icon, label, cls = '') => `<button data-act="${a}" title="${label}" aria-label="${label}" class="${cls}">${icon}</button>`;
+  const b = (a, icon, label, cls = '') => `<button data-act="${a}" title="${label}" aria-label="${label}" class="${cls}">${sym(icon)}</button>`;
   switch (d.status) {
     case 'downloading': return b('pause', '❚❚', 'Pause') + b('cancel', '■', 'Cancel', 'danger');
     case 'queued': return b('pause', '❚❚', 'Hold') + b('cancel', '■', 'Cancel', 'danger');
@@ -133,7 +145,7 @@ function opsFor(d) {
     case 'paused': return b('resume', '▶', 'Resume') + b('cancel', '■', 'Cancel', 'danger');
     case 'error': case 'cancelled': return b('resume', '↻', 'Retry') + b('delete', '✕', 'Remove', 'danger');
     case 'done': return (state.hosted
-      ? `<a class="dl" href="/api/downloads/${d.id}/file" download title="Download file" aria-label="Download file">⤓</a>`
+      ? `<a class="dl" href="/api/downloads/${d.id}/file" download title="Download file" aria-label="Download file">${sym('⤓')}</a>`
       : b('reveal', '↗', 'Show in Finder')) + b('delete', '✕', 'Remove from library', 'danger');
     case 'expired': return b('delete', '✕', 'Remove from library', 'danger');
   }
@@ -151,14 +163,16 @@ function makeRow(d) {
 
 function paintRow(li, d) {
   // Title/thumbnail can arrive after the row exists (one-click adds from the extension).
-  const img = $('img', li);
-  if (d.thumbnail && img.getAttribute('src') !== d.thumbnail) img.src = d.thumbnail;
-  img.hidden = !d.thumbnail;
+  for (const img of li.querySelectorAll('img')) {
+    if (d.thumbnail && img.getAttribute('src') !== d.thumbnail) img.src = d.thumbnail;
+    img.hidden = !d.thumbnail;
+  }
+  $('.thumb', li).style.setProperty('--p', `${d.progress}%`);
   $('.dur', li).textContent = clock(d.duration);
   $('.title', li).textContent = d.title || d.url;
   $('.title', li).href = d.url;
   li.dataset.status = d.status;
-  const q = d.quality === 'audio' ? 'MP3' : d.quality === 'best' ? 'BEST' : d.quality + 'P';
+  const q = d.quality === 'audio' ? 'MP3' : d.quality === 'best' ? two('BEST', 'Best quality') : d.quality + two('P', 'p');
   $('.sub', li).innerHTML = `${esc(site(d))} · ${esc(d.uploader || '')} · <b>${q}</b>`;
 
   const cells = $('.bar', li).children;
@@ -171,17 +185,17 @@ function paintRow(li, d) {
   if (d.status === 'error') s.push(`<span class="err">${esc(d.error)}</span>`);
   else {
     s.push(`<span>${d.progress.toFixed(1)}%</span>`);
-    s.push(`<span>${bytes(d.downloaded)} / ${bytes(d.total)}</span>`);
+    s.push(`<span>${bytes(d.downloaded)} ${two('/', 'of')} ${bytes(d.total)}</span>`);
     if (d.speed) s.push(`<span>${bytes(d.speed)}/s</span>`);
-    if (d.eta != null && d.status === 'downloading') s.push(`<span>ETA ${clock(d.eta)}</span>`);
-    if (d.frag_count) s.push(`<span>chunk ${d.frag_index}/${d.frag_count}</span>`);
+    if (d.eta != null && d.status === 'downloading') s.push(`<span>${two(`ETA ${clock(d.eta)}`, `${spell(d.eta)} left`)}</span>`);
+    if (d.frag_count) s.push(`<span>chunk ${d.frag_index}${two('/', ' of ')}${d.frag_count}</span>`);
     if (d.status === 'done' && d.finished_at) s.push(`<span>saved ${esc(d.finished_at)}</span>`);
   }
   $('.stats', li).innerHTML = s.join('');
 
   const stamp = $('.stamp', li);
   stamp.dataset.s = d.status;
-  stamp.textContent = { downloading: 'Pulling', processing: 'Merging' }[d.status] || d.status;
+  stamp.innerHTML = { downloading: two('Pulling', 'Downloading'), processing: 'Merging', error: two('error', 'Failed') }[d.status] || d.status;
   $('.ops', li).innerHTML = opsFor(d);
 }
 

@@ -71,7 +71,7 @@
       add(d, '720', { status: 'downloading', progress: 8, downloaded: d.size * 0.08 * MB, frag_index: 5 });
       add(a, '1080');
     }
-    document.getElementById('demo-text').textContent = 'This is a demo with sample downloads; nothing is really downloaded. Pause or resume one, or press Probe to add another.';
+    document.getElementById('demo-text').textContent = 'This is a demo with sample downloads; nothing is really downloaded. Pause or resume one, or add another from the box below.';
     document.getElementById('demo-btn').hidden = true;
     document.getElementById('url').value = 'https://example.com/sample-video';
   });

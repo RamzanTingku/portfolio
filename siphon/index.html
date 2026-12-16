@@ -1,18 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-design="v2">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Siphon — local download manager</title>
-  <style>.demo-bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:0 0 22px;padding:14px 16px;border:2px solid currentColor}.demo-bar p{margin:0;flex:1 1 320px}.demo-bar button{min-height:44px;padding:0 18px;font:inherit;font-weight:700;cursor:pointer;background:#ff4f1f;color:#111;border:2px solid #111}@media(max-width:480px){.tabs button{padding-inline:9px;font-size:14px}.tabs .no{display:none}.meters{flex-wrap:wrap}}</style>
+  <style>.demo-bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:0 0 22px;padding:14px 16px;border:2px solid currentColor}.demo-bar p{margin:0;flex:1 1 320px}.demo-bar button{min-height:44px;padding:0 18px;font:inherit;font-weight:700;cursor:pointer;background:#ff4f1f;color:#111;border:2px solid #111}@media(max-width:480px){.tabs button{padding-inline:9px;font-size:14px}.tabs .no{display:none}.meters{flex-wrap:wrap}}
+  [data-design=v2] .demo-bar{border:0;border-radius:12px;margin-top:20px;background:#e8f1fa;padding:12px 16px}[data-design=v2] .demo-bar button{min-height:40px;border:0;border-radius:8px;background:#1466b8;color:#fff;font-weight:500}</style>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="v2.css">
+  <script src="design.js"></script>
 </head>
 <body>
   <header class="masthead">
     <div class="brand">
-      <h1>SIPHON</h1>
+      <h1><span class="only-v1">SIPHON</span><span class="only-v2">Siphon</span></h1>
       <p id="brand-sub">Local download manager<br><span>yt-dlp engine · 127.0.0.1</span></p>
+      <span class="design" role="group" aria-label="Design">Design<button type="button" value="v1">v1</button><button type="button" value="v2">v2</button></span>
     </div>
     <dl class="meters">
       <div><dt>Active</dt><dd id="m-active">0</dd></div>
@@ -25,11 +29,11 @@
   <main>
     <div class="demo-bar"><p id="demo-text">Siphon runs on your own computer. See how it works here with sample downloads.</p><button type="button" id="demo-btn">Try the demo</button></div>
     <section class="intake">
-      <h2><span class="no">01</span> Feed a link</h2>
+      <h2><span class="no">01</span> <span class="only-v1">Feed a link</span><span class="only-v2">Paste a video link</span></h2>
       <form id="probe-form" class="feed">
         <input id="url" type="url" required autocomplete="off" spellcheck="false"
                placeholder="https://www.youtube.com/watch?v=…  ·  facebook.com/…/videos/…  ·  playlists work too">
-        <button type="submit" id="probe-btn">Probe <kbd>↵</kbd></button>
+        <button type="submit" id="probe-btn"><span class="only-v1">Probe</span><span class="only-v2">Get video</span> <kbd>↵</kbd></button>
       </form>
       <div id="probe-out"></div>
     </section>
@@ -109,7 +113,7 @@
   <template id="row-tpl">
     <li class="row">
       <span class="idx"></span>
-      <div class="thumb"><img alt="" loading="lazy" referrerpolicy="no-referrer"><span class="dur"></span></div>
+      <div class="thumb"><img class="base" alt="" loading="lazy" referrerpolicy="no-referrer"><img class="fill" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="dur"></span></div>
       <div class="meta">
         <a class="title" target="_blank" rel="noopener noreferrer"></a>
         <p class="sub"></p>
