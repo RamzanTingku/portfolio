@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Siphon — local download manager</title>
+  <style>.demo-bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:0 0 22px;padding:14px 16px;border:2px solid currentColor}.demo-bar p{margin:0;flex:1 1 320px}.demo-bar button{min-height:44px;padding:0 18px;font:inherit;font-weight:700;cursor:pointer;background:#ff4f1f;color:#111;border:2px solid #111}@media(max-width:480px){.tabs button{padding-inline:9px;font-size:14px}.tabs .no{display:none}.meters{flex-wrap:wrap}}</style>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand">
+      <h1>SIPHON</h1>
+      <p id="brand-sub">Local download manager<br><span>yt-dlp engine · 127.0.0.1</span></p>
+    </div>
+    <dl class="meters">
+      <div><dt>Active</dt><dd id="m-active">0</dd></div>
+      <div><dt>Queued</dt><dd id="m-queued">0</dd></div>
+      <div class="wide"><dt>Throughput</dt><dd id="m-speed">0 B/s</dd></div>
+      <div><dt>Done</dt><dd id="m-done">0</dd></div>
+    </dl>
+  </header>
+
+  <main>
+    <div class="demo-bar"><p id="demo-text">Siphon runs on your own computer. See how it works here with sample downloads.</p><button type="button" id="demo-btn">Try the demo</button></div>
+    <section class="intake">
+      <h2><span class="no">01</span> Feed a link</h2>
+      <form id="probe-form" class="feed">
+        <input id="url" type="url" required autocomplete="off" spellcheck="false"
+               placeholder="https://www.youtube.com/watch?v=…  ·  facebook.com/…/videos/…  ·  playlists work too">
+        <button type="submit" id="probe-btn">Probe <kbd>↵</kbd></button>
+      </form>
+      <div id="probe-out"></div>
+    </section>
+
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="queue" aria-selected="true"><span class="no">02</span> Queue <b id="c-queue">0</b></button>
+      <button role="tab" data-tab="library"><span class="no">03</span> Library <b id="c-library">0</b></button>
+      <button role="tab" data-tab="settings"><span class="no">04</span> Settings</button>
+    </nav>
+
+    <section id="tab-queue" class="panel">
+      <div class="toolbar">
+        <button class="ghost" data-bulk="pause">Pause all</button>
+        <button class="ghost" data-bulk="resume">Resume all</button>
+        <button class="ghost" data-bulk="clear">Clear failed</button>
+      </div>
+      <ol id="queue" class="rows"></ol>
+      <p class="empty" id="queue-empty">The queue is empty. Paste a link above.</p>
+    </section>
+
+    <section id="tab-library" class="panel" hidden>
+      <div class="toolbar">
+        <input id="lib-search" type="search" placeholder="Filter by title or channel…">
+        <button class="ghost" id="open-folder" data-local-only>Open folder ↗</button>
+      </div>
+      <ol id="library" class="rows"></ol>
+      <p class="empty" id="library-empty">Nothing finished yet.</p>
+    </section>
+
+    <section id="tab-settings" class="panel" hidden>
+      <form id="settings-form" class="settings">
+        <label data-local-only>Download folder <input name="downloadDir" required></label>
+        <label>Simultaneous downloads <input name="maxConcurrent" type="number" min="1" max="8"></label>
+        <label>Connections per file <small>parallel fragments, the IDM trick</small>
+          <input name="fragments" type="number" min="1" max="16"></label>
+        <label>Speed limit <small>e.g. 2M, 500K — empty for unlimited</small>
+          <input name="rateLimit" pattern="(\d+(\.\d+)?[KMGkmg]?)?"></label>
+        <label>Default quality
+          <select name="defaultQuality">
+            <option value="best">Best available</option><option value="2160">2160p</option>
+            <option value="1080">1080p</option><option value="720">720p</option>
+            <option value="480">480p</option><option value="audio">MP3 audio</option>
+          </select></label>
+        <label data-local-only>Use cookies from <small>only used when a video needs a login: macOS may ask for keychain access then</small>
+          <select name="cookiesFromBrowser">
+            <option value="">Don't use cookies</option><option value="chrome">Chrome</option>
+            <option value="safari">Safari</option><option value="firefox">Firefox</option>
+            <option value="brave">Brave</option><option value="edge">Edge</option>
+            <option value="vivaldi">Vivaldi</option><option value="opera">Opera</option>
+          </select><small id="cookie-warn" class="warn" hidden>Couldn't read this browser's cookies, so Siphon is downloading without them. Pick the browser you're signed in to Facebook with.</small></label>
+        <p id="settings-locked" class="settings-note" hidden>Only an admin can change these settings.</p>
+        <div class="actions"><button type="submit">Save settings</button><span id="saved" hidden>Saved ✓</span></div>
+      </form>
+      <div>
+        <aside class="bookmarklet">
+          <h3>Browser button</h3>
+          <p>Drag this to your bookmarks bar. Click it on any YouTube or Facebook video page to send it to Siphon.</p>
+          <a id="bm" href="#">⤓ Siphon this</a>
+        </aside>
+        <section class="account" id="account" hidden>
+          <h3>Account</h3>
+          <p class="whoami">Logged in as <b id="me-name"></b></p>
+          <p>The browser extension needs an API token. Making a new one stops the old one working.</p>
+          <div class="row-btns">
+            <button class="ghost" id="new-token">New extension token</button>
+            <button class="ghost" id="logout">Log out</button>
+          </div>
+          <code id="token-out" hidden></code>
+          <ul class="limits" id="limits"></ul>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer>Only download videos you own or have permission to save. Siphon does not bypass DRM.</footer>
+
+  <template id="row-tpl">
+    <li class="row">
+      <span class="idx"></span>
+      <div class="thumb"><img alt="" loading="lazy" referrerpolicy="no-referrer"><span class="dur"></span></div>
+      <div class="meta">
+        <a class="title" target="_blank" rel="noopener noreferrer"></a>
+        <p class="sub"></p>
+        <div class="bar" aria-hidden="true"></div>
+        <p class="stats"></p>
+      </div>
+      <span class="stamp"></span>
+      <div class="ops"></div>
+    </li>
+  </template>
+
+  <script src="demo.js"></script>
+  <script src="app.js" type="module"></script>
+</body>
+</html>

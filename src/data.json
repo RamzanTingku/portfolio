@@ -3,102 +3,207 @@
   {
    "name": "Sheba.xyz",
    "kind": "Home services marketplace",
-   "did": "I worked on ordering, cart and checkout, pricing, payments, bookings, vouchers and ratings, in both the native Android and Flutter apps.",
+   "did": "Service marketplace: ordering, cart and checkout, pricing, payments, bookings, vouchers, ratings, tickets, top-up and utility bills.",
    "icon": "https://play-lh.googleusercontent.com/0HL8-_cO_Ky3HgiucUT_hNndztfXq0MZ8g57h7y7Ddg1HK3hh9gdo-KZQHch8ALpJGNMzrXrT1vjGH9b7AEGE1s=w240-h240",
-   "link": "https://play.google.com/store/apps/details?id=xyz.sheba.customersapp"
+   "link": "https://play.google.com/store/apps/details?id=xyz.sheba.customersapp",
+   "tech": "Native Android, Flutter",
+   "ios": "https://apps.apple.com/app/id1399019504"
   },
   {
    "name": "Shuttle",
    "kind": "Daily commute booking",
-   "did": "I worked on the booking journey for riders and companies, merging apps into one, payments, ride tracking and trip history.",
+   "did": "Ride sharing for individuals and companies: routes, bookings, payments, ride tracking, trip history and issue reporting.",
    "icon": "https://play-lh.googleusercontent.com/yCT9aqyO4Y-jzGhd1kOdYEXpEckte367D5imCKJx73CYMfoi486Zi-VA3r7RPYovxS9DrDc_onpudiIh9mWt=w240-h240",
-   "link": "https://play.google.com/store/apps/details?id=com.easytransport.shuttle"
+   "link": "https://play.google.com/store/apps/details?id=com.easytransport.shuttle",
+   "tech": "Flutter"
   },
   {
    "name": "Entrez",
    "kind": "Service marketplace and logistics",
-   "did": "I build Flutter features: live order updates, API and location work, releases and production fixes."
+   "did": "Flutter apps for logistics, service providers and a marketplace: live orders, API and location features, releases and production fixes.",
+   "tech": "Flutter, Android"
   },
   {
    "name": "sPro",
    "kind": "For service providers",
-   "did": "I worked on the job flows that connect Sheba's service providers with their customers.",
+   "did": "Service providers' app: assigned jobs and the steps that connect providers with customers.",
    "icon": "https://play-lh.googleusercontent.com/vXplWYMNs1A55c_sT8KLKLffmZ-CCiNQtkGcm_J8ezj2eKCcfmXdrpA9pr6i0bEgGBhzE5qzMysVRmDwI5QvgsU=w240-h240",
-   "link": "https://play.google.com/store/apps/details?id=xyz.sheba.resource"
+   "link": "https://play.google.com/store/apps/details?id=xyz.sheba.resource",
+   "tech": "Flutter",
+   "ios": "https://apps.apple.com/app/id1511707916"
   },
   {
    "name": "sManager",
    "kind": "Point of sale and business tools",
-   "did": "I worked on point of sale, order handling and day-to-day business features for shop owners.",
+   "did": "Business management for shop and service managers: point of sale, orders, withdrawals, rewards, loans and Bluetooth receipt printing.",
    "icon": "https://play-lh.googleusercontent.com/7M-bVGMFoQi8AjxG8jbH2SHELHelRLdp-_bKZpmxNJP7IAYKHk-H40xE4SMzaVepTqVmIGKw0cm8LnoNoAJTtw=w240-h240",
-   "link": "https://play.google.com/store/apps/details?id=xyz.sheba.managerapp"
+   "link": "https://play.google.com/store/apps/details?id=xyz.sheba.managerapp",
+   "tech": "Native Android, Flutter",
+   "ios": "https://apps.apple.com/app/id6738626092"
   },
   {
    "name": "Bondhu",
    "kind": "Digital services and reselling",
-   "did": "I worked on mobile top-up, service referrals and everyday transactions.",
+   "did": "Digital services and reselling: mobile top-up, service referrals and everyday transactions.",
    "icon": "https://play-lh.googleusercontent.com/qQ4_lP-VJ2854H8Tp61RVxdxk3UTi19oC0dM1s5iF81vrJrqf4H-fXLqTTQyKBAXl0beJdDmTCKK8ofzeu4UzEg=w240-h240",
-   "link": "https://play.google.com/store/apps/details?id=xyz.sheba.bondhu"
+   "link": "https://play.google.com/store/apps/details?id=xyz.sheba.bondhu",
+   "tech": "Native Android, Flutter",
+   "ios": "https://apps.apple.com/app/id1559703342"
   },
   {
    "name": "REMITnGO",
    "kind": "International money transfer",
-   "did": "Send money abroad, manage recipients, track transfers and choose how they are paid out.",
+   "did": "Money transfer from the UK to other countries: onboarding, recipients, tracking, and payout by bank, cash pick-up or mobile wallet.",
    "icon": "https://play-lh.googleusercontent.com/Ol7lmH8RHYErtLKh_GcUFiiyEG-EWVE9QjXpCtoOFlWpAdGJyXp2a22vreC3ClM32d95f_vAkSY-4F7FIJyF=w240-h240",
-   "link": "https://play.google.com/store/apps/details?id=com.remitngo.bsel"
+   "link": "https://play.google.com/store/apps/details?id=com.remitngo.bsel",
+   "tech": "Flutter",
+   "ios": "https://apps.apple.com/app/id1494279671"
   },
   {
    "name": "Agritech",
    "kind": "Farm monitoring",
-   "did": "Follow farm sensors, crop conditions and irrigation.",
+   "did": "Smart farm monitoring with IoT sensors: crop conditions, irrigation and farm data.",
    "icon": "https://play-lh.googleusercontent.com/ieERf1QyT-eVY1Ijzsh1ASvmf7BEll37jhhfEkWcyzPYV79ftjKJWKaHAlZzQYN-DHO-6WYDqPpl8GfS0WZ3zQ=w240-h240",
-   "link": "https://play.google.com/store/apps/details?id=com.nodesdigitalbd.agritech"
+   "link": "https://play.google.com/store/apps/details?id=com.nodesdigitalbd.agritech",
+   "tech": "Flutter, Native Android"
   },
   {
    "name": "Quran with Maryam",
    "kind": "Recitation and reading",
    "did": "Recitations, translations, bookmarks and reading progress.",
    "icon": "https://play-lh.googleusercontent.com/Xyz-mZZKw6qTF1M4SoWI0U4QzooFQ-NpS82Sn2ha_NJq6NnA-aVrcA9mD-oKnRBkw_iZTdHoXTyhIFtUAOw4nA=w240-h240",
-   "link": "https://play.google.com/store/apps/details?id=com.app.quran_with_maryam"
+   "link": "https://play.google.com/store/apps/details?id=com.app.quran_with_maryam",
+   "tech": "Flutter, Native Android",
+   "ios": "https://apps.apple.com/app/id6445825345"
   },
   {
    "name": "Orca Marine",
    "kind": "Marine surveys",
-   "did": "Survey and inspection work for ships and container vessels.",
+   "did": "Inspection and survey management for ships and container vessels.",
    "icon": "https://play-lh.googleusercontent.com/OcS5v6od2jP9v6Qu6wM20wwNkn7-K6wc0mKeXyFGj942V1B-UGcyl53AObtk1wZkESil-XOJ2qYkxWfRIpXunQ=w240-h240",
-   "link": "https://play.google.com/store/apps/details?id=com.nodesdigitalbd.orcamarine"
+   "link": "https://play.google.com/store/apps/details?id=com.nodesdigitalbd.orcamarine",
+   "tech": "Flutter, Native Android"
   }
  ],
  "jobs": [
   {
-   "when": "Oct 2023 to now",
-   "role": "Project Lead and Senior Mobile Developer",
-   "where": "Pounce (Entrez)",
-   "did": "Flutter features for a service marketplace and logistics platform, from API work to releases and production support."
+   "when": "October 2023 - Present",
+   "role": "Senior Mobile Application Developer and Project Lead",
+   "where": "Pounce",
+   "points": [
+    "Build and maintain key parts of Entrez, a group of Flutter and Android apps for logistics, service providers and a marketplace.",
+    "Structured order handling and multi-service checkout with Clean Architecture, BLoC and Provider.",
+    "Built REST API integrations, live location tracking, geofencing and real-time order updates with sockets and Firebase.",
+    "Manage Google Play releases, automated build distribution, crash monitoring with Crashlytics and Sentry, and production fixes.",
+    "Coordinate mobile, backend and QA work, sprint planning and delivery."
+   ]
   },
   {
-   "when": "Oct 2022 to Oct 2023",
+   "when": "October 2022 - October 2023",
    "role": "Lead Mobile Application Developer",
    "where": "Shuttle",
-   "did": "Ride booking for riders and companies, app unification, partner app features, payments and ride tracking."
+   "points": [
+    "Led improvements to the ride-booking journey for individual and company customers.",
+    "Helped merge the separate customer and company apps into one product, and maintained partner app features.",
+    "Worked on booking, payment, ride tracking, trip history and issue reporting."
+   ]
   },
   {
-   "when": "Jun to Sep 2022",
-   "role": "Senior Mobile Application Developer, contract",
+   "when": "June 2022 - September 2022",
+   "role": "Senior Mobile Application Developer (Contract)",
    "where": "Nagad",
-   "did": "Auditing apps, user-reported issues and moving native code to Flutter."
+   "points": [
+    "Supported the TMR and Prism auditing apps and resolved issues reported by users.",
+    "Helped rebuild and move native mobile apps to Flutter."
+   ]
   },
   {
-   "when": "Sep 2018 to Jun 2022",
-   "role": "Mobile Developer, then Lead",
+   "when": "2021 - June 2022",
+   "role": "Lead Mobile Application Developer, Marketplace App",
    "where": "Sheba.xyz",
-   "did": "Android and Flutter apps for customers, service providers and businesses. Led mobile development of the marketplace at the end."
+   "points": [
+    "Led mobile development of the company's main service marketplace app.",
+    "Owned mobile delivery of ordering, cart and checkout, pricing, payments, bookings, vouchers, ratings and accounts.",
+    "Worked with product, backend and QA teams on features, releases and production issues.",
+    "Helped move the marketplace app from native Android to Flutter."
+   ]
   },
   {
-   "when": "May to Sep 2018",
+   "when": "September 2018 - 2021",
+   "role": "Mobile Application Developer",
+   "where": "Sheba.xyz",
+   "points": [
+    "Built and maintained native Android and Flutter apps for customers, service providers, managers and other business users.",
+    "Integrated Firebase notifications, Google Maps and location, payments, deep links, local storage and backend APIs.",
+    "Managed Android releases and updates on Google Play.",
+    "Helped set up automated build, testing, distribution and code-quality checks."
+   ]
+  },
+  {
+   "when": "May 2018 - September 2018",
    "role": "Junior App Developer",
    "where": "Nextdot Bangladesh",
-   "did": "Android features and support."
+   "points": [
+    "Developed and supported Android app features."
+   ]
   }
+ ],
+ "web": [
+  {
+   "name": "Rally",
+   "link": "https://rally-admin-dev.vercel.app",
+   "did": "Software for event agencies, from the first enquiry to the final profit: quotes, planning, vendors, invoices and payments, in English and Bangla. Includes AI help for drafting quotes and replies.",
+   "tech": "TypeScript, React, Next.js, Fastify, PostgreSQL, Redis, Docker"
+  },
+  {
+   "name": "TaskFlow",
+   "link": "https://taskflow-ramzan.vercel.app",
+   "did": "A team board for web and mobile where every move appears on everyone's screen at once. Includes roles, charts, notifications and AI help for planning tickets.",
+   "tech": "TypeScript, Next.js, NestJS, PostgreSQL, Socket.IO, React Native"
+  },
+  {
+   "name": "Siphon",
+   "link": "https://ramzantingku.github.io/portfolio/siphon/",
+   "did": "A download manager with a browser extension, for media you have the right to keep. Downloads survive a restart and continue where they stopped.",
+   "tech": "JavaScript, Node.js, SQLite, Docker"
+  }
+ ],
+ "skills": [
+  [
+   "Mobile",
+   "Flutter, Dart, Kotlin, Java, Android SDK, Jetpack (LiveData, ViewModel, Room, Navigation), Hilt, React Native, platform channels"
+  ],
+  [
+   "Web",
+   "TypeScript, JavaScript, React, Next.js, Flutter Web"
+  ],
+  [
+   "Backend and APIs",
+   "Node.js, Express, NestJS, Spring Boot, PHP, Laravel, REST APIs, WebSockets, Retrofit, OkHttp"
+  ],
+  [
+   "Databases",
+   "PostgreSQL, MySQL, MongoDB, Redis, Firebase (Firestore, Realtime Database), Room, SQLite, Hive"
+  ],
+  [
+   "Architecture",
+   "Clean Architecture, MVVM, MVI, MVP, BLoC, Provider, Riverpod, GetX"
+  ],
+  [
+   "Maps and integrations",
+   "Google Maps, Places, geofencing, vehicle tracking, payment gateways, push notifications (FCM, OneSignal), deep links, audio/video calling, Bluetooth printing"
+  ],
+  [
+   "App stores",
+   "Google Play Console and Apple App Store: publishing, updates and release maintenance"
+  ],
+  [
+   "AI",
+   "LLM API integration, prompt design, speech to text, AI-assisted development"
+  ],
+  [
+   "Quality and delivery",
+   "Unit and integration testing, Docker, GitHub Actions, Jenkins, Azure DevOps, SonarQube, Crashlytics, Sentry, Jira, Agile/Scrum"
+  ]
  ]
 }

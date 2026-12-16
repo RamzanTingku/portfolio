@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ramzan Ullah · Senior Software Engineer</title>
-<meta name="description" content="Ramzan Ullah, senior software engineer in Dhaka. Eight years of mobile apps, plus web, backend and AI features. Skills, products and experience.">
+<meta name="description" content="Ramzan Ullah, senior software engineer in Dhaka. Eight years of Android and Flutter apps, plus web and backend. Skills, experience, apps and web products.">
 <meta name="theme-color" content="#f2f5fb">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,108 +36,86 @@ p{margin:0;max-width:62ch}
 section{padding:60px 0;border-top:1px solid var(--line)}
 .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:34px 56px;margin-top:30px}
 .skills p{color:var(--soft);margin-top:6px}
-.ai{grid-column:1/-1;background:var(--blue);color:#fff;border-radius:12px;padding:28px 30px;display:grid;grid-template-columns:1fr 1.6fr;gap:16px 40px}
-.ai h3{font-size:26px;letter-spacing:-.02em}
-.ai p{color:#e4e9fd;margin:0}
-.ai p+p{margin-top:12px}
-.product{display:grid;grid-template-columns:1.25fr 1fr;gap:24px 44px;align-items:start;margin-top:44px}
-.product h3{font-size:26px;letter-spacing:-.02em}
-.product p{margin-top:10px}
-.product .with{color:var(--soft);font-size:15.5px}
-.links{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:12px;font-weight:600}
-.links a{padding:8px 0}
-video{display:block;width:100%;aspect-ratio:16/9;border-radius:10px;background:var(--ink)}
-.apps{list-style:none;padding:0;margin:30px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px 40px}
-.apps li{display:grid;grid-template-columns:48px 1fr;gap:14px;align-items:center}
+.job{display:grid;grid-template-columns:270px 1fr;gap:6px 40px;padding:28px 0;border-top:1px solid var(--line)}
+.jobs{margin-top:26px}.job>p{color:var(--soft)}
+.job h3 span{display:block;font-weight:500;color:var(--blue);margin-top:5px;font-size:17px}
+.job ul{margin:12px 0 0;padding-left:20px;max-width:66ch}.job li{margin:5px 0}
+.web{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:30px}
+.web h3{font-size:24px}.web p{margin-top:10px}.web .with{color:var(--soft);font-size:15.5px}
+.web a{display:inline-block;margin-top:10px;padding:8px 0;font-weight:600;overflow-wrap:anywhere}
+.note{margin-top:30px;color:var(--soft)}.edu{margin-top:18px}
+.apps{list-style:none;padding:0;margin:30px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:34px 48px}
+.apps li{display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:start}
+.apps p{margin-top:6px}.stores{display:flex;flex-wrap:wrap;gap:0 20px;font-weight:600;font-size:16px}.stores a{padding:8px 0}
 .ico{width:48px;height:48px;border-radius:11px;object-fit:cover;background:#fff;display:grid;place-items:center}
 .ico.txt{background:var(--pale);color:var(--blue);font-weight:700;font-size:21px}
 .apps b{display:block;line-height:1.3}
 .apps small{color:var(--soft);font-size:15px}
-dl{display:grid;grid-template-columns:220px 1fr;margin:24px 0 0}
-dt,dd{padding:15px 0;border-top:1px solid var(--line);margin:0}
-dt{color:var(--soft)}dd{color:var(--soft)}dd b{color:var(--ink);display:block}
 .end{background:var(--ink);color:#fff;border:0}
 .end p{margin:14px 0 26px;color:#c9d3f3}
 .end a{color:#fff}.end .btn{border-color:#fff}.end .btn.go{background:#fff;color:var(--ink)}
 .end .btn:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
-@media(max-width:800px){.skills,.ai,.product{grid-template-columns:1fr}.hero{padding:48px 0}section{padding:48px 0}dl{grid-template-columns:1fr}dd{border:0;padding-top:0}dt{padding-bottom:0}nav div div{gap:16px;font-size:15px}.ai{padding:24px 22px}}
+@media(max-width:800px){.skills,.apps,.web,.job{grid-template-columns:1fr}.hero{padding:48px 0}section{padding:48px 0}nav div div{gap:14px;font-size:15px}nav .wide{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><a class="name" href="#top">Ramzan Ullah</a><div><a href="#skills">Skills</a><a href="#products">Products</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="wrap"><a class="name" href="#top">Ramzan Ullah</a><div><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#apps">Apps</a><a href="#web">Web</a><a class="wide" href="#contact">Contact</a></div></div></nav>
 <main id="top">
 <div class="wrap hero">
-  <h1>Senior software engineer for mobile, web and AI.</h1>
-  <p>I'm Ramzan Ullah, based in Dhaka. I've built mobile apps for more than eight years, for marketplaces, ride booking and money transfer. I also build the web apps, backends and AI features around them.</p>
-  <div class="btns"><a class="btn go" href="Ramzan-Ullah-CV.pdf">Download my CV</a><a class="btn" href="mailto:ramzantingku@gmail.com">Email me</a></div>
+  <h1>Senior software engineer for mobile and web.</h1>
+  <p>I'm Ramzan Ullah, based in Dhaka. For more than eight years I've built Android and Flutter apps for service marketplaces, ride booking, logistics and money transfer, and looked after their store releases. I also build web apps and their backends.</p>
+  <div class="btns"><a class="btn go" href="Ramzan-Ullah-CV.pdf">Download my CV</a><a class="btn" href="mailto:ramzantingku@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/ramzan-ullah-7617a7402/">LinkedIn</a></div>
 </div>
 
 <section id="skills"><div class="wrap">
   <h2>Core skills</h2>
-  <div class="skills">
-    <div class="ai"><h3>AI in real products</h3><div>
-      <p>I connect language models to product features: text, voice and photos become forms, quotes, tickets and reports. Answers must fit a fixed format, prices and totals come from the database, and a person approves every result.</p>
-      <p>LLM APIs, prompt design, structured output, speech to text, reading images, usage limits, privacy, and AI-assisted development.</p></div></div>
-    <div><h3>Mobile</h3><p>Flutter, Dart, Kotlin, Java, Android SDK, Jetpack, React Native. BLoC, Riverpod, MVVM and Clean Architecture.</p></div>
-    <div><h3>Web</h3><p>TypeScript, JavaScript, React, Next.js, Flutter Web.</p></div>
-    <div><h3>Backend and data</h3><p>Node.js, NestJS, Fastify, Express, REST, WebSockets. PostgreSQL, MySQL, MongoDB, Redis, Firebase.</p></div>
-    <div><h3>Delivery</h3><p>Docker, GitHub Actions, Jenkins, Azure DevOps, Google Play releases, Crashlytics, Sentry, automated tests.</p></div>
-  </div>
-</div></section>
-
-<section id="products"><div class="wrap">
-  <h2>Products I've built</h2>
-  <div class="product">
-    <video controls preload="none" playsinline muted poster="media/rally-quote.jpg" src="media/rally-quote.mp4" aria-label="Rally: pricing and sending a quote"></video>
-    <div><h3>Rally</h3>
-      <p>Software for event agencies, from the first enquiry to the final profit: quotes, planning, vendors, invoices and payments, in English and Bangla.</p>
-      <p><b>AI:</b> turns a client's message or a spoken request into a quote, drafts replies, reads receipts and answers questions about the business.</p>
-      <p class="with">TypeScript, Fastify, PostgreSQL, Redis, React, Next.js, Docker</p>
-      
-    </div>
-  </div>
-  <div class="product">
-    <video controls preload="none" playsinline muted poster="media/taskflow-board.jpg" src="media/taskflow-board.mp4" aria-label="TaskFlow: the live board"></video>
-    <div><h3>TaskFlow</h3>
-      <p>A team board for web and mobile. Every move appears on everyone's screen at once.</p>
-      <p><b>AI:</b> breaks a goal into tickets to check, and sums up the team's day with links to the work.</p>
-      <p class="with">TypeScript, NestJS, PostgreSQL, Socket.IO, Next.js, React Native</p>
-      <div class="links"><a href="https://taskflow-ramzan.vercel.app">Open the demo</a><a href="https://github.com/RamzanTingku/taskflow">Read the code</a></div>
-    </div>
-  </div>
-  <div class="product">
-    <video controls preload="none" playsinline muted poster="media/siphon-queue.jpg" src="media/siphon-queue.mp4" aria-label="Siphon: the download queue"></video>
-    <div><h3>Siphon</h3>
-      <p>A download manager with a browser extension, for media you have the right to keep. Downloads survive a restart and continue where they stopped.</p>
-      <p class="with">Node.js, SQLite, browser extension, Docker</p>
-      <div class="links"><a href="https://github.com/RamzanTingku/siphon">Read the code</a></div>
-    </div>
-  </div>
-  <p class="with" style="margin-top:32px;color:var(--soft)">Demos can take a minute to wake up. The AI features are built and tested, and not switched on in the public demos yet.</p>
-</div></section>
-
-<section id="apps"><div class="wrap">
-  <h2>Apps I've worked on</h2>
-  <ul class="apps"><li><img class="ico" src="https://play-lh.googleusercontent.com/0HL8-_cO_Ky3HgiucUT_hNndztfXq0MZ8g57h7y7Ddg1HK3hh9gdo-KZQHch8ALpJGNMzrXrT1vjGH9b7AEGE1s=w240-h240" alt="" loading="lazy" referrerpolicy="no-referrer" data-letter="S"><div><b><a href="https://play.google.com/store/apps/details?id=xyz.sheba.customersapp">Sheba.xyz</a></b><small>Home services marketplace</small></div></li>
-<li><img class="ico" src="https://play-lh.googleusercontent.com/yCT9aqyO4Y-jzGhd1kOdYEXpEckte367D5imCKJx73CYMfoi486Zi-VA3r7RPYovxS9DrDc_onpudiIh9mWt=w240-h240" alt="" loading="lazy" referrerpolicy="no-referrer" data-letter="S"><div><b><a href="https://play.google.com/store/apps/details?id=com.easytransport.shuttle">Shuttle</a></b><small>Daily commute booking</small></div></li>
-<li><span class="ico txt" aria-hidden="true">E</span><div><b>Entrez</b><small>Service marketplace and logistics</small></div></li>
-<li><img class="ico" src="https://play-lh.googleusercontent.com/vXplWYMNs1A55c_sT8KLKLffmZ-CCiNQtkGcm_J8ezj2eKCcfmXdrpA9pr6i0bEgGBhzE5qzMysVRmDwI5QvgsU=w240-h240" alt="" loading="lazy" referrerpolicy="no-referrer" data-letter="s"><div><b><a href="https://play.google.com/store/apps/details?id=xyz.sheba.resource">sPro</a></b><small>For service providers</small></div></li>
-<li><img class="ico" src="https://play-lh.googleusercontent.com/7M-bVGMFoQi8AjxG8jbH2SHELHelRLdp-_bKZpmxNJP7IAYKHk-H40xE4SMzaVepTqVmIGKw0cm8LnoNoAJTtw=w240-h240" alt="" loading="lazy" referrerpolicy="no-referrer" data-letter="s"><div><b><a href="https://play.google.com/store/apps/details?id=xyz.sheba.managerapp">sManager</a></b><small>Point of sale and business tools</small></div></li>
-<li><img class="ico" src="https://play-lh.googleusercontent.com/qQ4_lP-VJ2854H8Tp61RVxdxk3UTi19oC0dM1s5iF81vrJrqf4H-fXLqTTQyKBAXl0beJdDmTCKK8ofzeu4UzEg=w240-h240" alt="" loading="lazy" referrerpolicy="no-referrer" data-letter="B"><div><b><a href="https://play.google.com/store/apps/details?id=xyz.sheba.bondhu">Bondhu</a></b><small>Digital services and reselling</small></div></li>
-<li><img class="ico" src="https://play-lh.googleusercontent.com/Ol7lmH8RHYErtLKh_GcUFiiyEG-EWVE9QjXpCtoOFlWpAdGJyXp2a22vreC3ClM32d95f_vAkSY-4F7FIJyF=w240-h240" alt="" loading="lazy" referrerpolicy="no-referrer" data-letter="R"><div><b><a href="https://play.google.com/store/apps/details?id=com.remitngo.bsel">REMITnGO</a></b><small>International money transfer</small></div></li>
-<li><img class="ico" src="https://play-lh.googleusercontent.com/ieERf1QyT-eVY1Ijzsh1ASvmf7BEll37jhhfEkWcyzPYV79ftjKJWKaHAlZzQYN-DHO-6WYDqPpl8GfS0WZ3zQ=w240-h240" alt="" loading="lazy" referrerpolicy="no-referrer" data-letter="A"><div><b><a href="https://play.google.com/store/apps/details?id=com.nodesdigitalbd.agritech">Agritech</a></b><small>Farm monitoring</small></div></li>
-<li><img class="ico" src="https://play-lh.googleusercontent.com/Xyz-mZZKw6qTF1M4SoWI0U4QzooFQ-NpS82Sn2ha_NJq6NnA-aVrcA9mD-oKnRBkw_iZTdHoXTyhIFtUAOw4nA=w240-h240" alt="" loading="lazy" referrerpolicy="no-referrer" data-letter="Q"><div><b><a href="https://play.google.com/store/apps/details?id=com.app.quran_with_maryam">Quran with Maryam</a></b><small>Recitation and reading</small></div></li>
-<li><img class="ico" src="https://play-lh.googleusercontent.com/OcS5v6od2jP9v6Qu6wM20wwNkn7-K6wc0mKeXyFGj942V1B-UGcyl53AObtk1wZkESil-XOJ2qYkxWfRIpXunQ=w240-h240" alt="" loading="lazy" referrerpolicy="no-referrer" data-letter="O"><div><b><a href="https://play.google.com/store/apps/details?id=com.nodesdigitalbd.orcamarine">Orca Marine</a></b><small>Marine surveys</small></div></li></ul>
+  <div class="skills"><div><h3>Mobile</h3><p>Flutter, Dart, Kotlin, Java, Android SDK, Jetpack (LiveData, ViewModel, Room, Navigation), Hilt, React Native, platform channels</p></div>
+<div><h3>Web</h3><p>TypeScript, JavaScript, React, Next.js, Flutter Web</p></div>
+<div><h3>Backend and APIs</h3><p>Node.js, Express, NestJS, Spring Boot, PHP, Laravel, REST APIs, WebSockets, Retrofit, OkHttp</p></div>
+<div><h3>Databases</h3><p>PostgreSQL, MySQL, MongoDB, Redis, Firebase (Firestore, Realtime Database), Room, SQLite, Hive</p></div>
+<div><h3>Architecture</h3><p>Clean Architecture, MVVM, MVI, MVP, BLoC, Provider, Riverpod, GetX</p></div>
+<div><h3>Maps and integrations</h3><p>Google Maps, Places, geofencing, vehicle tracking, payment gateways, push notifications (FCM, OneSignal), deep links, audio/video calling, Bluetooth printing</p></div>
+<div><h3>App stores</h3><p>Google Play Console and Apple App Store: publishing, updates and release maintenance</p></div>
+<div><h3>AI</h3><p>LLM API integration, prompt design, speech to text, AI-assisted development</p></div>
+<div><h3>Quality and delivery</h3><p>Unit and integration testing, Docker, GitHub Actions, Jenkins, Azure DevOps, SonarQube, Crashlytics, Sentry, Jira, Agile/Scrum</p></div></div>
 </div></section>
 
 <section id="experience"><div class="wrap">
   <h2>Experience</h2>
-  <dl><dt>Oct 2023 to now</dt><dd><b>Project Lead and Senior Mobile Developer, Pounce (Entrez)</b>Flutter features for a service marketplace and logistics platform, from API work to releases and production support.</dd>
-<dt>Oct 2022 to Oct 2023</dt><dd><b>Lead Mobile Application Developer, Shuttle</b>Ride booking for riders and companies, app unification, partner app features, payments and ride tracking.</dd>
-<dt>Jun to Sep 2022</dt><dd><b>Senior Mobile Application Developer, contract, Nagad</b>Auditing apps, user-reported issues and moving native code to Flutter.</dd>
-<dt>Sep 2018 to Jun 2022</dt><dd><b>Mobile Developer, then Lead, Sheba.xyz</b>Android and Flutter apps for customers, service providers and businesses. Led mobile development of the marketplace at the end.</dd>
-<dt>May to Sep 2018</dt><dd><b>Junior App Developer, Nextdot Bangladesh</b>Android features and support.</dd><dt>2011 to 2016</dt><dd><b>B.Sc. (Hons) in Computer Science and Engineering</b>University of Comilla</dd></dl>
+  <div class="jobs"><article class="job"><p>October 2023 - Present</p><div><h3>Senior Mobile Application Developer and Project Lead<span>Pounce</span></h3><ul><li>Build and maintain key parts of Entrez, a group of Flutter and Android apps for logistics, service providers and a marketplace.</li><li>Structured order handling and multi-service checkout with Clean Architecture, BLoC and Provider.</li><li>Built REST API integrations, live location tracking, geofencing and real-time order updates with sockets and Firebase.</li><li>Manage Google Play releases, automated build distribution, crash monitoring with Crashlytics and Sentry, and production fixes.</li><li>Coordinate mobile, backend and QA work, sprint planning and delivery.</li></ul></div></article>
+<article class="job"><p>October 2022 - October 2023</p><div><h3>Lead Mobile Application Developer<span>Shuttle</span></h3><ul><li>Led improvements to the ride-booking journey for individual and company customers.</li><li>Helped merge the separate customer and company apps into one product, and maintained partner app features.</li><li>Worked on booking, payment, ride tracking, trip history and issue reporting.</li></ul></div></article>
+<article class="job"><p>June 2022 - September 2022</p><div><h3>Senior Mobile Application Developer (Contract)<span>Nagad</span></h3><ul><li>Supported the TMR and Prism auditing apps and resolved issues reported by users.</li><li>Helped rebuild and move native mobile apps to Flutter.</li></ul></div></article>
+<article class="job"><p>2021 - June 2022</p><div><h3>Lead Mobile Application Developer, Marketplace App<span>Sheba.xyz</span></h3><ul><li>Led mobile development of the company&#x27;s main service marketplace app.</li><li>Owned mobile delivery of ordering, cart and checkout, pricing, payments, bookings, vouchers, ratings and accounts.</li><li>Worked with product, backend and QA teams on features, releases and production issues.</li><li>Helped move the marketplace app from native Android to Flutter.</li></ul></div></article>
+<article class="job"><p>September 2018 - 2021</p><div><h3>Mobile Application Developer<span>Sheba.xyz</span></h3><ul><li>Built and maintained native Android and Flutter apps for customers, service providers, managers and other business users.</li><li>Integrated Firebase notifications, Google Maps and location, payments, deep links, local storage and backend APIs.</li><li>Managed Android releases and updates on Google Play.</li><li>Helped set up automated build, testing, distribution and code-quality checks.</li></ul></div></article>
+<article class="job"><p>May 2018 - September 2018</p><div><h3>Junior App Developer<span>Nextdot Bangladesh</span></h3><ul><li>Developed and supported Android app features.</li></ul></div></article></div>
+</div></section>
+
+<section id="apps"><div class="wrap">
+  <h2>Mobile apps I've worked on</h2>
+  <ul class="apps"><li><img class="ico" src="https://play-lh.googleusercontent.com/0HL8-_cO_Ky3HgiucUT_hNndztfXq0MZ8g57h7y7Ddg1HK3hh9gdo-KZQHch8ALpJGNMzrXrT1vjGH9b7AEGE1s=w240-h240" alt="" loading="lazy" referrerpolicy="no-referrer" data-letter="S"><div><b>Sheba.xyz</b><small>Home services marketplace · Native Android, Flutter</small><p>Service marketplace: ordering, cart and checkout, pricing, payments, bookings, vouchers, ratings, tickets, top-up and utility bills.</p><div class="stores"><a href="https://play.google.com/store/apps/details?id=xyz.sheba.customersapp" aria-label="Sheba.xyz on Google Play">Google Play</a><a href="https://apps.apple.com/app/id1399019504" aria-label="Sheba.xyz on App Store">App Store</a></div></div></li>
+<li><img class="ico" src="https://play-lh.googleusercontent.com/yCT9aqyO4Y-jzGhd1kOdYEXpEckte367D5imCKJx73CYMfoi486Zi-VA3r7RPYovxS9DrDc_onpudiIh9mWt=w240-h240" alt="" loading="lazy" referrerpolicy="no-referrer" data-letter="S"><div><b>Shuttle</b><small>Daily commute booking · Flutter</small><p>Ride sharing for individuals and companies: routes, bookings, payments, ride tracking, trip history and issue reporting.</p><div class="stores"><a href="https://play.google.com/store/apps/details?id=com.easytransport.shuttle" aria-label="Shuttle on Google Play">Google Play</a></div></div></li>
+<li><span class="ico txt" aria-hidden="true">E</span><div><b>Entrez</b><small>Service marketplace and logistics · Flutter, Android</small><p>Flutter apps for logistics, service providers and a marketplace: live orders, API and location features, releases and production fixes.</p><div class="stores"></div></div></li>
+<li><img class="ico" src="https://play-lh.googleusercontent.com/vXplWYMNs1A55c_sT8KLKLffmZ-CCiNQtkGcm_J8ezj2eKCcfmXdrpA9pr6i0bEgGBhzE5qzMysVRmDwI5QvgsU=w240-h240" alt="" loading="lazy" referrerpolicy="no-referrer" data-letter="s"><div><b>sPro</b><small>For service providers · Flutter</small><p>Service providers&#x27; app: assigned jobs and the steps that connect providers with customers.</p><div class="stores"><a href="https://play.google.com/store/apps/details?id=xyz.sheba.resource" aria-label="sPro on Google Play">Google Play</a><a href="https://apps.apple.com/app/id1511707916" aria-label="sPro on App Store">App Store</a></div></div></li>
+<li><img class="ico" src="https://play-lh.googleusercontent.com/7M-bVGMFoQi8AjxG8jbH2SHELHelRLdp-_bKZpmxNJP7IAYKHk-H40xE4SMzaVepTqVmIGKw0cm8LnoNoAJTtw=w240-h240" alt="" loading="lazy" referrerpolicy="no-referrer" data-letter="s"><div><b>sManager</b><small>Point of sale and business tools · Native Android, Flutter</small><p>Business management for shop and service managers: point of sale, orders, withdrawals, rewards, loans and Bluetooth receipt printing.</p><div class="stores"><a href="https://play.google.com/store/apps/details?id=xyz.sheba.managerapp" aria-label="sManager on Google Play">Google Play</a><a href="https://apps.apple.com/app/id6738626092" aria-label="sManager on App Store">App Store</a></div></div></li>
+<li><img class="ico" src="https://play-lh.googleusercontent.com/qQ4_lP-VJ2854H8Tp61RVxdxk3UTi19oC0dM1s5iF81vrJrqf4H-fXLqTTQyKBAXl0beJdDmTCKK8ofzeu4UzEg=w240-h240" alt="" loading="lazy" referrerpolicy="no-referrer" data-letter="B"><div><b>Bondhu</b><small>Digital services and reselling · Native Android, Flutter</small><p>Digital services and reselling: mobile top-up, service referrals and everyday transactions.</p><div class="stores"><a href="https://play.google.com/store/apps/details?id=xyz.sheba.bondhu" aria-label="Bondhu on Google Play">Google Play</a><a href="https://apps.apple.com/app/id1559703342" aria-label="Bondhu on App Store">App Store</a></div></div></li>
+<li><img class="ico" src="https://play-lh.googleusercontent.com/Ol7lmH8RHYErtLKh_GcUFiiyEG-EWVE9QjXpCtoOFlWpAdGJyXp2a22vreC3ClM32d95f_vAkSY-4F7FIJyF=w240-h240" alt="" loading="lazy" referrerpolicy="no-referrer" data-letter="R"><div><b>REMITnGO</b><small>International money transfer · Flutter</small><p>Money transfer from the UK to other countries: onboarding, recipients, tracking, and payout by bank, cash pick-up or mobile wallet.</p><div class="stores"><a href="https://play.google.com/store/apps/details?id=com.remitngo.bsel" aria-label="REMITnGO on Google Play">Google Play</a><a href="https://apps.apple.com/app/id1494279671" aria-label="REMITnGO on App Store">App Store</a></div></div></li>
+<li><img class="ico" src="https://play-lh.googleusercontent.com/ieERf1QyT-eVY1Ijzsh1ASvmf7BEll37jhhfEkWcyzPYV79ftjKJWKaHAlZzQYN-DHO-6WYDqPpl8GfS0WZ3zQ=w240-h240" alt="" loading="lazy" referrerpolicy="no-referrer" data-letter="A"><div><b>Agritech</b><small>Farm monitoring · Flutter, Native Android</small><p>Smart farm monitoring with IoT sensors: crop conditions, irrigation and farm data.</p><div class="stores"><a href="https://play.google.com/store/apps/details?id=com.nodesdigitalbd.agritech" aria-label="Agritech on Google Play">Google Play</a></div></div></li>
+<li><img class="ico" src="https://play-lh.googleusercontent.com/Xyz-mZZKw6qTF1M4SoWI0U4QzooFQ-NpS82Sn2ha_NJq6NnA-aVrcA9mD-oKnRBkw_iZTdHoXTyhIFtUAOw4nA=w240-h240" alt="" loading="lazy" referrerpolicy="no-referrer" data-letter="Q"><div><b>Quran with Maryam</b><small>Recitation and reading · Flutter, Native Android</small><p>Recitations, translations, bookmarks and reading progress.</p><div class="stores"><a href="https://play.google.com/store/apps/details?id=com.app.quran_with_maryam" aria-label="Quran with Maryam on Google Play">Google Play</a><a href="https://apps.apple.com/app/id6445825345" aria-label="Quran with Maryam on App Store">App Store</a></div></div></li>
+<li><img class="ico" src="https://play-lh.googleusercontent.com/OcS5v6od2jP9v6Qu6wM20wwNkn7-K6wc0mKeXyFGj942V1B-UGcyl53AObtk1wZkESil-XOJ2qYkxWfRIpXunQ=w240-h240" alt="" loading="lazy" referrerpolicy="no-referrer" data-letter="O"><div><b>Orca Marine</b><small>Marine surveys · Flutter, Native Android</small><p>Inspection and survey management for ships and container vessels.</p><div class="stores"><a href="https://play.google.com/store/apps/details?id=com.nodesdigitalbd.orcamarine" aria-label="Orca Marine on Google Play">Google Play</a></div></div></li></ul>
+</div></section>
+
+<section id="web"><div class="wrap">
+  <h2>Web products I've built</h2>
+  <div class="web"><div><h3>Rally</h3><p>Software for event agencies, from the first enquiry to the final profit: quotes, planning, vendors, invoices and payments, in English and Bangla. Includes AI help for drafting quotes and replies.</p><p class="with">TypeScript, React, Next.js, Fastify, PostgreSQL, Redis, Docker</p><a href="https://rally-admin-dev.vercel.app">rally-admin-dev.vercel.app</a></div>
+<div><h3>TaskFlow</h3><p>A team board for web and mobile where every move appears on everyone&#x27;s screen at once. Includes roles, charts, notifications and AI help for planning tickets.</p><p class="with">TypeScript, Next.js, NestJS, PostgreSQL, Socket.IO, React Native</p><a href="https://taskflow-ramzan.vercel.app">taskflow-ramzan.vercel.app</a></div>
+<div><h3>Siphon</h3><p>A download manager with a browser extension, for media you have the right to keep. Downloads survive a restart and continue where they stopped.</p><p class="with">JavaScript, Node.js, SQLite, Docker</p><a href="https://ramzantingku.github.io/portfolio/siphon/">ramzantingku.github.io/portfolio/siphon</a></div></div>
+  <p class="note">TaskFlow and Siphon have a demo button, with no sign-up. A site can take a minute to wake up.</p>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2>Education</h2>
+  <p class="edu"><b>B.Sc. (Hons) in Computer Science and Engineering</b><br>University of Comilla, 2011 - 2016</p>
 </div></section>
 </main>
 <section class="end" id="contact"><div class="wrap">

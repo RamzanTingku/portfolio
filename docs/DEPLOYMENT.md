@@ -16,9 +16,9 @@ passwords, keys or private client details.
 
 | To change | Edit |
 |---|---|
-| The list of apps, your jobs, and Rally's demo link (`rallyDemo`) | `src/data.json` |
+| Skills, jobs, apps and web products | `src/data.json` (the CV uses it too) |
 | Text and design | `src/index.html` |
-| Videos and their still pictures | `media/` |
+| Siphon's demo page | `siphon/` (its screens, with sample downloads) |
 | The CV people download | replace `Ramzan-Ullah-CV.pdf` |
 
 Don't edit `index.html` in the main folder: the build replaces it.
@@ -46,7 +46,7 @@ python3 src/build.py
 ```
 
 ```bash
-git add index.html src media mobile software-engineer Ramzan-Ullah-CV.pdf
+git add index.html src siphon mobile software-engineer Ramzan-Ullah-CV.pdf
 ```
 
 ```bash
@@ -91,4 +91,3 @@ files as they are.
 | The old version still shows | Wait a few minutes, then reload with `Cmd+Shift+R` |
 | Your change never appears | Check you ran `python3 src/build.py` before committing, and that the Actions run is green |
 | A page shows 404 | Addresses are case-sensitive, and the file must be committed |
-| A video or picture is missing | Check its name in `media/` matches the page exactly. GitHub refuses files over 100 MB |
