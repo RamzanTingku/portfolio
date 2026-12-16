@@ -4,106 +4,199 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ramzan Ullah · Senior Software Engineer</title>
-<meta name="description" content="Ramzan Ullah, senior software engineer in Dhaka. Eight years of Android and Flutter apps, plus web and backend. Skills, experience, apps and web products.">
-<meta name="theme-color" content="#f2f5fb">
+<meta name="description" content="Ramzan Ullah, senior software engineer in Dhaka. Eight years of Android and Flutter apps, plus web and backend. Tap through the apps on a working phone.">
+<meta name="theme-color" content="#0b1020">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f2f5fb;--card:#fff;--ink:#10183a;--soft:#4b5577;--line:#ccd4e8;--blue:#2340d9;--pale:#dfe6fb}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Schibsted Grotesk",system-ui,sans-serif}
-a{color:var(--blue)}
-:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;justify-content:space-between;align-items:center;min-height:60px;gap:16px}
-nav a{color:var(--ink);text-decoration:none;padding:10px 0}
-nav .name{font-weight:700}
-nav div div{display:flex;gap:26px}
-h1,h2,h3{line-height:1.12;text-wrap:balance;margin:0;font-weight:700}
-h1{font-size:clamp(38px,5.6vw,64px);letter-spacing:-.035em;max-width:16ch}
-h2{font-size:clamp(28px,3.4vw,38px);letter-spacing:-.025em}
-h3{font-size:19px}
-p{margin:0;max-width:62ch}
-.hero{padding:76px 0 64px}
-.hero p{font-size:20px;color:var(--soft);margin:22px 0 28px}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:6px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600}
-.btn.go{background:var(--blue);border-color:var(--blue);color:#fff}
-.btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
-section{padding:60px 0;border-top:1px solid var(--line)}
-.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:34px 56px;margin-top:30px}
-.skills p{color:var(--soft);margin-top:6px}
-.job{display:grid;grid-template-columns:270px 1fr;gap:6px 40px;padding:28px 0;border-top:1px solid var(--line)}
-.jobs{margin-top:26px}.job>p{color:var(--soft)}
-.job h3 span{display:block;font-weight:500;color:var(--blue);margin-top:5px;font-size:17px}
-.job ul{margin:12px 0 0;padding-left:20px;max-width:66ch}.job li{margin:5px 0}
-.web{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:30px}
-.web h3{font-size:24px}.web p{margin-top:10px}.web .with{color:var(--soft);font-size:15.5px}
-.web a{display:inline-block;margin-top:10px;padding:8px 0;font-weight:600;overflow-wrap:anywhere}
-.note{margin-top:30px;color:var(--soft)}.edu{margin-top:18px}
-.apps{list-style:none;padding:0;margin:30px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:34px 48px}
-.apps li{display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:start}
-.apps p{margin-top:6px}.stores{display:flex;flex-wrap:wrap;gap:0 20px;font-weight:600;font-size:16px}.stores a{padding:8px 0}
-.ico{width:48px;height:48px;border-radius:11px;object-fit:cover;background:#fff;display:grid;place-items:center}
-.ico.txt{background:var(--pale);color:var(--blue);font-weight:700;font-size:21px}
-.apps b{display:block;line-height:1.3}
-.apps small{color:var(--soft);font-size:15px}
-.end{background:var(--ink);color:#fff;border:0}
-.end p{margin:14px 0 26px;color:#c9d3f3}
-.end a{color:#fff}.end .btn{border-color:#fff}.end .btn.go{background:#fff;color:var(--ink)}
-.end .btn:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
-@media(max-width:800px){.skills,.apps,.web,.job{grid-template-columns:1fr}.hero{padding:48px 0}section{padding:48px 0}nav div div{gap:14px;font-size:15px}nav .wide{display:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{color-scheme:dark;--bg:#0b1020;--panel:#131d33;--line:#2a3857;--ink:#f4f7ff;--soft:#b3bed5;--mint:#7ce5c2;--blue:#8b9cff;--head:Manrope,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--mint);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--head);margin:0;text-wrap:balance}
+h1{font-weight:800;font-size:clamp(40px,5.4vw,66px);line-height:1.06;letter-spacing:-.04em}
+h2{font-weight:800;font-size:clamp(28px,3.4vw,40px);letter-spacing:-.03em;line-height:1.15}
+p{margin:0}
+nav{position:sticky;top:0;z-index:9;background:#0b1020f2;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:66px;gap:16px}
+nav a{text-decoration:none;padding:11px 0;color:var(--soft)}nav a:hover,nav a.on{color:var(--ink)}
+nav a.on{box-shadow:inset 0 -2px var(--mint)}
+nav .me{font:800 18px var(--head);color:var(--ink)}
+nav .links{display:flex;gap:26px;align-items:center}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:12px;border:1px solid var(--line);font-weight:700;text-decoration:none;transition:transform .18s,border-color .18s}
+.btn:hover{transform:translateY(-2px);border-color:var(--mint)}
+.btn.go,nav .links .go{background:var(--mint);border-color:var(--mint);color:#08131c}
+nav .links .go{padding:8px 16px;border-radius:10px;font-weight:700}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+
+.top{background:radial-gradient(ellipse 60% 90% at 82% 30%,#24356f,transparent 70%)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center;padding:56px 0 72px}
+.hero .lead{font-size:19px;color:var(--soft);margin-top:22px;max-width:34em}
+.facts{display:flex;flex-wrap:wrap;gap:18px 44px;margin:38px 0 0}
+.facts div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.facts dt{color:var(--soft);font-size:15px}.facts dd{margin:0;font:800 32px/1.1 var(--head);color:var(--mint)}
+
+.phonebox{justify-self:center;text-align:center}
+.hint{color:var(--soft);font-size:15px;margin-top:16px}
+.phone{position:relative;width:310px;height:620px;border-radius:50px;padding:11px;background:linear-gradient(140deg,#66759c,#1b2642 30%,#0d1424 70%,#465478);box-shadow:0 40px 80px #0009;text-align:left}
+.screen{position:relative;height:100%;border-radius:40px;overflow:hidden;background:#1a2550;isolation:isolate}
+.wall{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.bar{display:flex;justify-content:space-between;padding:13px 26px 0;font:700 14px var(--head)}
+.cam{position:absolute;left:50%;top:12px;width:78px;height:21px;margin-left:-39px;border-radius:12px;background:#060a14;z-index:4}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 8px;padding:24px 18px 0}
+.app{background:none;border:0;padding:0;display:grid;justify-items:center;gap:5px;font-size:13px;font-weight:500;line-height:1.2}
+.ico{width:58px;height:58px;border-radius:15px;object-fit:cover;background:#fff;display:grid;place-items:center;font:800 25px var(--head);color:#fff;transition:transform .18s}
+.app:hover .ico{transform:scale(1.08)}.app:active .ico{transform:scale(.92)}
+.app span:last-child{max-width:84px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dock{position:absolute;inset:auto 12px 22px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:11px 6px 9px;border-radius:26px;background:#0b1226cc}
+.home{position:absolute;bottom:0;left:0;right:0;height:22px;background:none;border:0;z-index:5}
+.home i{display:block;width:108px;height:5px;border-radius:3px;background:#fff;margin:3px auto 0}.open:not([hidden])+.home i{background:#131b31}
+.open{position:absolute;inset:0;z-index:3;background:#f5f7fd;color:#131b31;padding:58px 22px 30px;display:flex;flex-direction:column;transform-origin:var(--x,50%) var(--y,50%);animation:pop .28s cubic-bezier(.2,.9,.3,1)}
+.open[hidden]{display:none}
+@keyframes pop{from{transform:scale(.2);opacity:0}}
+.open .ico{width:76px;height:76px;border-radius:20px;font-size:34px;box-shadow:0 8px 20px #131b3133}
+.open h3{font-size:25px;letter-spacing:-.02em;margin-top:14px;line-height:1.15}
+.open .kind{color:#54607d;font-size:15px}.open .did{margin-top:12px;font-size:15.5px;line-height:1.5}
+.open .tech{margin-top:10px;color:#54607d;font-size:14px}
+.open .stores{margin-top:auto;display:grid;gap:8px}
+.open .stores a{display:grid;place-items:center;min-height:44px;border-radius:12px;background:#131b31;color:#fff;font-weight:700;text-decoration:none;font-size:15px}
+.open .step{display:flex;justify-content:space-between;margin:8px 0 2px}
+.open .step button{background:none;border:0;min-height:40px;font-weight:700;color:#3346c4;font-size:15px;padding:0 4px}
+
+section{padding:64px 0}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 44px;margin-top:30px}
+.skills h3{font-size:18px;color:var(--mint);margin-bottom:5px}.skills p{color:var(--soft);font-size:16px}
+.tint{background:#0f172b;border-block:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0 26px}
+.chips button{min-height:44px;padding:0 17px;border-radius:22px;border:1px solid var(--line);background:none;font-weight:600}
+.chips button:hover{border-color:var(--mint)}
+.chips button[aria-pressed=true]{background:var(--mint);border-color:var(--mint);color:#08131c}
+.work{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.work li{display:grid;grid-template-columns:58px 1fr;gap:4px 15px;padding:17px;border-radius:18px;background:var(--panel);transition:transform .18s,background .18s}
+.work li:hover{transform:translateY(-3px);background:#1a2744}.work li[hidden]{display:none}
+.work .ico{grid-row:span 2}.work h3{font-size:18px;line-height:1.25}.work small{display:block;color:var(--soft);font-size:15px;line-height:1.35;margin-top:2px}
+.work .go{display:flex;flex-wrap:wrap;gap:0 18px;font-size:15px;font-weight:700;color:var(--mint)}.work .go a{padding:8px 0;text-underline-offset:4px}
+.note{color:var(--soft);font-size:15px;margin-top:20px}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
+.jobs{margin-top:26px}
+summary{display:grid;grid-template-columns:250px 1fr 28px;gap:4px 24px;align-items:center;padding:20px 0;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary time{color:var(--mint);font-weight:600;font-size:16px}
+summary h3{font-size:19px;line-height:1.3}summary h3 span{display:block;font:500 16px "DM Sans",sans-serif;color:var(--soft)}
+summary::after{content:"+";font:600 26px/1 var(--head);color:var(--mint);text-align:center;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}summary:hover h3{color:var(--mint)}
+details ul{margin:0 0 24px 274px;padding-left:20px;color:var(--soft);max-width:64ch}details li{margin:5px 0}
+.edu{margin-top:24px;color:var(--soft)}.edu b{color:var(--ink)}
+.end{background:var(--mint);color:#08131c}.end p{margin-top:10px;font-size:18px}
+.end .wrap{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between}
+.end .btns{margin:0}.end .btn{border-color:#08131c}.end .btn.go{background:#08131c;color:#fff}
+@media(max-width:900px){.hero{grid-template-columns:1fr;gap:44px;padding-top:40px}.skills,.work{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){section{padding:48px 0}.skills,.work{grid-template-columns:1fr}.skills{gap:22px}nav .links{gap:15px;font-size:15px}nav .links .go{display:none}nav .me{font-size:16px}summary{grid-template-columns:1fr 28px}summary time{grid-column:1/-1}details ul{margin-left:0}.facts{gap:18px 24px}.facts dt{font-size:14px;max-width:7em}.top{background:radial-gradient(ellipse 120% 45% at 50% 78%,#24356f,transparent 72%)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><a class="name" href="#top">Ramzan Ullah</a><div><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#apps">Apps</a><a href="#web">Web</a><a class="wide" href="#contact">Contact</a></div></div></nav>
-<main id="top">
-<div class="wrap hero">
-  <h1>Senior software engineer for mobile and web.</h1>
-  <p>I'm Ramzan Ullah, based in Dhaka. For more than eight years I've built Android and Flutter apps for service marketplaces, ride booking, logistics and money transfer, and looked after their store releases. I also build web apps and their backends.</p>
-  <div class="btns"><a class="btn go" href="Ramzan-Ullah-CV.pdf">Download my CV</a><a class="btn" href="mailto:ramzantingku@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/ramzan-ullah-7617a7402/">LinkedIn</a></div>
-</div>
+<nav><div class="wrap"><a class="me" href="#top">Ramzan Ullah</a><div class="links"><a href="#skills">Skills</a><a href="#work">Work</a><a href="#experience">Experience</a><a class="go" href="#contact">Contact</a></div></div></nav>
+<main>
+<div class="top" id="top"><div class="wrap hero">
+  <div>
+    <h1>I build mobile apps people use, and the web behind them.</h1>
+    <p class="lead">I'm Ramzan Ullah, a senior software engineer in Dhaka. I work with Flutter, native Android, React and Node.js, from the first screen to the store release.</p>
+    <div class="btns"><a class="btn go" href="Ramzan-Ullah-CV.pdf">Download my CV</a><a class="btn" href="mailto:ramzantingku@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/ramzan-ullah-7617a7402/">LinkedIn</a></div>
+    <dl class="facts"><div><dt>years of experience</dt><dd>8+</dd></div><div><dt>mobile apps</dt><dd><!--NAPPS--></dd></div><div><dt>web products</dt><dd><!--NWEB--></dd></div></dl>
+  </div>
+  <div class="phonebox">
+    <div class="phone"><div class="cam"></div><div class="screen">
+      <svg class="wall" viewBox="0 0 288 598" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1b2a63"/><stop offset="1" stop-color="#7f83e0"/></linearGradient><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5f78c9"/><stop offset="1" stop-color="#162452"/></linearGradient></defs>
+        <path fill="url(#sky)" d="M0 0h288v430H0z"/><circle cx="226" cy="372" r="32" fill="#ffd9b0"/>
+        <path fill="#6a74cf" d="M0 392q46-34 92-12t92-10 104 14v60H0z"/><path fill="#34488f" d="M0 412q60-22 122-4t166-8v40H0z"/>
+        <path fill="url(#sea)" d="M0 426h288v172H0z"/><path stroke="#ffd9b0" stroke-width="4" stroke-linecap="round" opacity=".55" d="M204 440h46M214 453h28M208 466h36"/>
+        <g transform="translate(46 2)"><path fill="#0d1733" d="M44 446q44 25 104 0-12 25-52 25t-52-25"/><path fill="#7ce5c2" d="M92 444v-64q37 20 34 58z"/><path fill="#4fb898" d="M92 444v-64q12 34 6 63z"/></g>
+      </svg>
+      <div class="bar"><span id="clock">9:41</span><span>5G</span></div>
+      <div id="homescreen"><div class="grid"><!--PHONE--></div><div class="dock"><!--DOCK--></div></div>
+      <div class="open" id="open" hidden role="region" aria-live="polite" aria-label="App details"></div>
+      <button class="home" id="home" aria-label="Back to the phone's home screen"><i></i></button>
+    </div></div>
+    <p class="hint" id="hint">Tap an app to see what I did on it.</p>
+  </div>
+</div></div>
 
 <section id="skills"><div class="wrap">
   <h2>Core skills</h2>
   <div class="skills"><!--SKILLS--></div>
 </div></section>
 
-<section id="experience"><div class="wrap">
-  <h2>Experience</h2>
-  <div class="jobs"><!--JOBS--></div>
-</div></section>
-
-<section id="apps"><div class="wrap">
-  <h2>Mobile apps I've worked on</h2>
-  <ul class="apps"><!--APPS--></ul>
-</div></section>
-
-<section id="web"><div class="wrap">
-  <h2>Web products I've built</h2>
-  <div class="web"><!--WEB--></div>
+<section id="work" class="tint"><div class="wrap">
+  <h2>Work</h2>
+  <div class="chips" id="chips" role="group" aria-label="Filter the work"></div>
+  <ul class="work" id="list"><!--WORK--></ul>
   <p class="note">TaskFlow and Siphon have a demo button, with no sign-up. A site can take a minute to wake up.</p>
 </div></section>
 
-<section id="education"><div class="wrap">
-  <h2>Education</h2>
-  <p class="edu"><b>B.Sc. (Hons) in Computer Science and Engineering</b><br>University of Comilla, 2011 - 2016</p>
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="jobs"><!--JOBS--></div>
+  <p class="edu"><b>B.Sc. (Hons) in Computer Science and Engineering</b>, University of Comilla, 2011 - 2016</p>
 </div></section>
 </main>
 <section class="end" id="contact"><div class="wrap">
-  <h2>Let's talk</h2>
-  <p>I'm open to senior software engineering and mobile roles. Email is the quickest way to reach me.</p>
-  <div class="btns"><a class="btn go" href="mailto:ramzantingku@gmail.com">ramzantingku@gmail.com</a><a class="btn" href="tel:+8801924784038">+880 1924-784038</a><a class="btn" href="https://github.com/RamzanTingku">GitHub</a><a class="btn" href="https://www.linkedin.com/in/ramzan-ullah-7617a7402/">LinkedIn</a></div>
+  <div><h2>Have something to build?</h2><p>I'm open to senior software engineering and mobile roles.</p></div>
+  <div class="btns"><a class="btn go" href="mailto:ramzantingku@gmail.com">ramzantingku@gmail.com</a><a class="btn" href="tel:+8801924784038">+880 1924-784038</a><a class="btn" href="https://github.com/RamzanTingku">GitHub</a></div>
 </div></section>
+<script type="application/json" id="data"><!--DATA--></script>
 <script>
-// The icons come from Google Play. When one doesn't load, show the app's first letter instead.
-document.querySelectorAll('img.ico').forEach(i=>{
-  const swap=()=>{const t=document.createElement('span');t.className='ico txt';t.ariaHidden='true';t.textContent=i.dataset.letter;i.replaceWith(t)};
-  if(i.complete&&i.src&&!i.naturalWidth&&i.loading!=='lazy')swap();else i.addEventListener('error',swap);
-});
+{
+  const $ = (id) => document.getElementById(id), items = JSON.parse($('data').textContent);
+  const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+  const letter = (it) => { const s = el('span', { className: 'ico', textContent: it.name[0] }); s.style.background = it.colour || '#1f8f7a'; s.setAttribute('aria-hidden', 'true'); return s; };
+  const icon = (it) => { if (!it.icon) return letter(it); const i = el('img', { className: 'ico', alt: '', referrerPolicy: 'no-referrer' }); i.onerror = () => i.replaceWith(letter(it)); i.src = it.icon; return i; };
+  // App icons come from Google Play: a letter stands in when one doesn't load.
+  for (const i of document.querySelectorAll('img.ico')) {
+    const swap = () => i.replaceWith(letter(items.find((x) => x.name === i.dataset.name)));
+    if (i.complete && !i.naturalWidth) swap(); else i.onerror = swap;
+  }
+
+  const open = $('open'), home = $('homescreen'); let from;
+  const show = (n, focus) => {
+    const it = items[(n + items.length) % items.length], at = items.indexOf(it);
+    const stores = [['link', it.ios || it.icon ? 'Google Play' : 'Open the website'], ['ios', 'App Store']].filter(([k]) => it[k]);
+    const step = (label, to) => el('button', { type: 'button', textContent: label, onclick: () => show(to, label) });
+    open.replaceChildren(icon(it), el('h3', { textContent: it.name }), el('p', { className: 'kind', textContent: it.kind }), el('p', { className: 'did', textContent: it.did }), el('p', { className: 'tech', textContent: it.tech }),
+      el('div', { className: 'stores' }, ...stores.map(([k, t]) => el('a', { href: it[k], textContent: t }))), el('div', { className: 'step' }, step('Previous', at - 1), step('Next', at + 1)));
+    open.hidden = false; home.inert = true; $('hint').textContent = 'Press the bar at the bottom to go back.';
+    [...open.querySelectorAll('button')].find((b) => b.textContent === (focus || 'Next')).focus({ preventScroll: true });
+  };
+  const close = () => { if (open.hidden) return; open.hidden = true; home.inert = false; $('hint').textContent = 'Tap an app to see what I did on it.'; from?.focus({ preventScroll: true }); };
+  home.addEventListener('click', (e) => {
+    const b = e.target.closest('.app'); if (!b) return;
+    const s = open.parentElement.getBoundingClientRect(), r = b.getBoundingClientRect();
+    open.style.setProperty('--x', r.left + r.width / 2 - s.left + 'px'); open.style.setProperty('--y', r.top + r.height / 2 - s.top + 'px');
+    from = b; show(+b.dataset.n);
+  });
+  $('home').onclick = close;
+  addEventListener('keydown', (e) => e.key === 'Escape' && close());
+  const tick = () => { $('clock').textContent = new Date().toLocaleTimeString('en-GB', { hour: 'numeric', minute: '2-digit' }); };
+  tick(); setInterval(tick, 20000);
+
+  const rows = [...$('list').children];
+  $('chips').append(...['All', ...new Set(items.flatMap((i) => i.tags))].map((t) => {
+    const hit = items.map((i) => t === 'All' || i.tags.includes(t));
+    const b = el('button', { type: 'button', textContent: `${t} ${hit.filter(Boolean).length}`, onclick: () => {
+      rows.forEach((r, n) => (r.hidden = !hit[n]));
+      for (const c of $('chips').children) c.setAttribute('aria-pressed', c === b);
+    } });
+    b.setAttribute('aria-pressed', t === 'All'); return b;
+  }));
+
+  const links = [...document.querySelectorAll('nav .links a')];
+  const spy = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting && links.forEach((a) => a.classList.toggle('on', !a.classList.contains('go') && a.hash === '#' + e.target.id))), { rootMargin: '-40% 0px -55%' });
+  document.querySelectorAll('#top,section[id]').forEach((s) => spy.observe(s));
+}
 </script>
 </body></html>

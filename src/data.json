@@ -7,7 +7,12 @@
    "icon": "https://play-lh.googleusercontent.com/0HL8-_cO_Ky3HgiucUT_hNndztfXq0MZ8g57h7y7Ddg1HK3hh9gdo-KZQHch8ALpJGNMzrXrT1vjGH9b7AEGE1s=w240-h240",
    "link": "https://play.google.com/store/apps/details?id=xyz.sheba.customersapp",
    "tech": "Native Android, Flutter",
-   "ios": "https://apps.apple.com/app/id1399019504"
+   "ios": "https://apps.apple.com/app/id1399019504",
+   "tags": [
+    "Flutter",
+    "Native Android",
+    "Payments"
+   ]
   },
   {
    "name": "Shuttle",
@@ -15,13 +20,23 @@
    "did": "Ride sharing for individuals and companies: routes, bookings, payments, ride tracking, trip history and issue reporting.",
    "icon": "https://play-lh.googleusercontent.com/yCT9aqyO4Y-jzGhd1kOdYEXpEckte367D5imCKJx73CYMfoi486Zi-VA3r7RPYovxS9DrDc_onpudiIh9mWt=w240-h240",
    "link": "https://play.google.com/store/apps/details?id=com.easytransport.shuttle",
-   "tech": "Flutter"
+   "tech": "Flutter",
+   "tags": [
+    "Flutter",
+    "Payments",
+    "Maps"
+   ]
   },
   {
    "name": "Entrez",
    "kind": "Service marketplace and logistics",
    "did": "Flutter apps for logistics, service providers and a marketplace: live orders, API and location features, releases and production fixes.",
-   "tech": "Flutter, Android"
+   "tech": "Flutter, Android",
+   "tags": [
+    "Flutter",
+    "Native Android",
+    "Maps"
+   ]
   },
   {
    "name": "sPro",
@@ -30,7 +45,10 @@
    "icon": "https://play-lh.googleusercontent.com/vXplWYMNs1A55c_sT8KLKLffmZ-CCiNQtkGcm_J8ezj2eKCcfmXdrpA9pr6i0bEgGBhzE5qzMysVRmDwI5QvgsU=w240-h240",
    "link": "https://play.google.com/store/apps/details?id=xyz.sheba.resource",
    "tech": "Flutter",
-   "ios": "https://apps.apple.com/app/id1511707916"
+   "ios": "https://apps.apple.com/app/id1511707916",
+   "tags": [
+    "Flutter"
+   ]
   },
   {
    "name": "sManager",
@@ -39,7 +57,11 @@
    "icon": "https://play-lh.googleusercontent.com/7M-bVGMFoQi8AjxG8jbH2SHELHelRLdp-_bKZpmxNJP7IAYKHk-H40xE4SMzaVepTqVmIGKw0cm8LnoNoAJTtw=w240-h240",
    "link": "https://play.google.com/store/apps/details?id=xyz.sheba.managerapp",
    "tech": "Native Android, Flutter",
-   "ios": "https://apps.apple.com/app/id6738626092"
+   "ios": "https://apps.apple.com/app/id6738626092",
+   "tags": [
+    "Flutter",
+    "Native Android"
+   ]
   },
   {
    "name": "Bondhu",
@@ -48,7 +70,11 @@
    "icon": "https://play-lh.googleusercontent.com/qQ4_lP-VJ2854H8Tp61RVxdxk3UTi19oC0dM1s5iF81vrJrqf4H-fXLqTTQyKBAXl0beJdDmTCKK8ofzeu4UzEg=w240-h240",
    "link": "https://play.google.com/store/apps/details?id=xyz.sheba.bondhu",
    "tech": "Native Android, Flutter",
-   "ios": "https://apps.apple.com/app/id1559703342"
+   "ios": "https://apps.apple.com/app/id1559703342",
+   "tags": [
+    "Flutter",
+    "Native Android"
+   ]
   },
   {
    "name": "REMITnGO",
@@ -57,7 +83,11 @@
    "icon": "https://play-lh.googleusercontent.com/Ol7lmH8RHYErtLKh_GcUFiiyEG-EWVE9QjXpCtoOFlWpAdGJyXp2a22vreC3ClM32d95f_vAkSY-4F7FIJyF=w240-h240",
    "link": "https://play.google.com/store/apps/details?id=com.remitngo.bsel",
    "tech": "Flutter",
-   "ios": "https://apps.apple.com/app/id1494279671"
+   "ios": "https://apps.apple.com/app/id1494279671",
+   "tags": [
+    "Flutter",
+    "Payments"
+   ]
   },
   {
    "name": "Agritech",
@@ -65,7 +95,11 @@
    "did": "Smart farm monitoring with IoT sensors: crop conditions, irrigation and farm data.",
    "icon": "https://play-lh.googleusercontent.com/ieERf1QyT-eVY1Ijzsh1ASvmf7BEll37jhhfEkWcyzPYV79ftjKJWKaHAlZzQYN-DHO-6WYDqPpl8GfS0WZ3zQ=w240-h240",
    "link": "https://play.google.com/store/apps/details?id=com.nodesdigitalbd.agritech",
-   "tech": "Flutter, Native Android"
+   "tech": "Flutter, Native Android",
+   "tags": [
+    "Flutter",
+    "Native Android"
+   ]
   },
   {
    "name": "Quran with Maryam",
@@ -74,7 +108,11 @@
    "icon": "https://play-lh.googleusercontent.com/Xyz-mZZKw6qTF1M4SoWI0U4QzooFQ-NpS82Sn2ha_NJq6NnA-aVrcA9mD-oKnRBkw_iZTdHoXTyhIFtUAOw4nA=w240-h240",
    "link": "https://play.google.com/store/apps/details?id=com.app.quran_with_maryam",
    "tech": "Flutter, Native Android",
-   "ios": "https://apps.apple.com/app/id6445825345"
+   "ios": "https://apps.apple.com/app/id6445825345",
+   "tags": [
+    "Flutter",
+    "Native Android"
+   ]
   },
   {
    "name": "Orca Marine",
@@ -82,7 +120,11 @@
    "did": "Inspection and survey management for ships and container vessels.",
    "icon": "https://play-lh.googleusercontent.com/OcS5v6od2jP9v6Qu6wM20wwNkn7-K6wc0mKeXyFGj942V1B-UGcyl53AObtk1wZkESil-XOJ2qYkxWfRIpXunQ=w240-h240",
    "link": "https://play.google.com/store/apps/details?id=com.nodesdigitalbd.orcamarine",
-   "tech": "Flutter, Native Android"
+   "tech": "Flutter, Native Android",
+   "tags": [
+    "Flutter",
+    "Native Android"
+   ]
   }
  ],
  "jobs": [
@@ -153,19 +195,35 @@
    "name": "Rally",
    "link": "https://rally-admin-dev.vercel.app",
    "did": "Software for event agencies, from the first enquiry to the final profit: quotes, planning, vendors, invoices and payments, in English and Bangla. Includes AI help for drafting quotes and replies.",
-   "tech": "TypeScript, React, Next.js, Fastify, PostgreSQL, Redis, Docker"
+   "tech": "TypeScript, React, Next.js, Fastify, PostgreSQL, Redis, Docker",
+   "tags": [
+    "Web",
+    "Payments"
+   ],
+   "kind": "Software for event agencies",
+   "colour": "#e8662f"
   },
   {
    "name": "TaskFlow",
    "link": "https://taskflow-ramzan.vercel.app",
    "did": "A team board for web and mobile where every move appears on everyone's screen at once. Includes roles, charts, notifications and AI help for planning tickets.",
-   "tech": "TypeScript, Next.js, NestJS, PostgreSQL, Socket.IO, React Native"
+   "tech": "TypeScript, Next.js, NestJS, PostgreSQL, Socket.IO, React Native",
+   "tags": [
+    "Web"
+   ],
+   "kind": "Real-time team board",
+   "colour": "#5a6bff"
   },
   {
    "name": "Siphon",
    "link": "https://ramzantingku.github.io/portfolio/siphon/",
    "did": "A download manager with a browser extension, for media you have the right to keep. Downloads survive a restart and continue where they stopped.",
-   "tech": "JavaScript, Node.js, SQLite, Docker"
+   "tech": "JavaScript, Node.js, SQLite, Docker",
+   "tags": [
+    "Web"
+   ],
+   "kind": "Download manager",
+   "colour": "#c9382a"
   }
  ],
  "skills": [
