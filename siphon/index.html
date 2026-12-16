@@ -1,56 +1,138 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" data-design="v2">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Siphon · Download manager</title>
-<meta name="description" content="Siphon saves videos you have the right to keep, with pause, resume and a library. It runs on your own computer.">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<style>
-:root { --ink: #14202b; --mute: #5b6975; --blue: #1466b8; --line: #dde4ea; --pale: #edf1f5; }
-* { box-sizing: border-box; }
-body { margin: 0 auto; max-width: 1080px; padding: 0 32px 40px; background: #fff; color: var(--ink); font: 400 17px/1.5 "Avenir Next", "Segoe UI", system-ui, sans-serif; }
-a { color: var(--blue); }
-:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
-header { display: flex; justify-content: space-between; align-items: center; padding: 28px 0; }
-header b { font-size: 24px; font-weight: 600; }
-h1 { margin: 40px 0 12px; max-width: 18ch; font-size: clamp(34px, 6vw, 56px); line-height: 1.08; font-weight: 600; letter-spacing: -.02em; text-wrap: balance; }
-p { margin: 0; max-width: 56ch; color: var(--mute); }
-img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
-.main { margin: 40px 0 72px; }
-section { display: grid; grid-template-columns: 1fr 1.7fr; gap: 40px; align-items: center; padding: 40px 0; border-top: 1px solid var(--line); }
-h2 { margin: 0 0 8px; font-size: 24px; line-height: 32px; font-weight: 600; }
-.more { display: block; }
-ul { margin: 20px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 16px 40px; }
-li { color: var(--mute); } li b { display: block; color: var(--ink); font-weight: 600; }
-footer { border-top: 1px solid var(--line); padding-top: 24px; font-size: 15px; }
-@media (max-width: 720px) { body { padding: 0 20px 32px; } h1 { margin-top: 16px; } .main { margin: 28px 0 48px; } section { grid-template-columns: 1fr; gap: 20px; padding: 32px 0; } ul { grid-template-columns: 1fr; } }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Siphon — local download manager</title>
+  <style>@media(max-width:480px){.tabs button{padding-inline:9px;font-size:14px}.tabs .no{display:none}.meters{flex-wrap:wrap}}</style>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="v2.css">
+  <script src="design.js"></script>
 </head>
 <body>
-<header><b>Siphon</b><a href="../">Ramzan's portfolio</a></header>
-<main>
-  <h1>Save videos you have the right to keep</h1>
-  <p>Siphon is a download manager that runs on your own computer. Paste a link, pick a quality, and it looks after the rest.</p>
-  <img class="main" src="queue.jpg" width="1600" height="1024" alt="Siphon's queue: two sample lectures downloading, with speed, time left and progress">
-  <section>
-    <div><h2>See it before you save it</h2><p>The title, picture and length come first, with the size of every quality, or only the sound as MP3.</p></div>
-    <img src="link.jpg" width="1400" height="518" loading="lazy" alt="A sample lecture found from its link, with quality choices from 480p to best, and MP3">
-  </section>
-  <section>
-    <div><h2>Your files, your folder</h2><p>Choose where videos go with your Mac's own folder window, and open any finished video in Finder.</p></div>
-    <img src="folder.jpg" width="1400" height="518" loading="lazy" alt="Siphon's settings, with the download folder and a Choose folder button">
-  </section>
-  <section class="more">
-    <h2>Also in Siphon</h2>
-    <ul>
-      <li><b>Carries on after a restart</b>Unfinished downloads wait, then continue where they stopped</li>
-      <li><b>Browser extension</b>Send a video to Siphon from the page you are on</li>
-      <li><b>Playlists</b>Pick only the videos you want from a list</li>
-      <li><b>Shared on a server</b>Each person signs in and sees only their own downloads</li>
-    </ul>
-  </section>
-</main>
-<footer><p>Built by Ramzan Ullah with JavaScript, Node.js, SQLite and Docker. Siphon does not bypass copy protection.</p></footer>
+  <header class="masthead">
+    <div class="brand">
+      <h1><span class="only-v1">SIPHON</span><span class="only-v2">Siphon</span></h1>
+      <p id="brand-sub">Local download manager<br><span>yt-dlp engine · 127.0.0.1</span></p>
+      <span class="design" role="group" aria-label="Design">Design<button type="button" value="v1">v1</button><button type="button" value="v2">v2</button></span>
+    </div>
+    <dl class="meters">
+      <div><dt>Active</dt><dd id="m-active">0</dd></div>
+      <div><dt>Queued</dt><dd id="m-queued">0</dd></div>
+      <div class="wide"><dt>Throughput</dt><dd id="m-speed">0 B/s</dd></div>
+      <div><dt>Done</dt><dd id="m-done">0</dd></div>
+    </dl>
+  </header>
+
+  <main>
+    <section class="intake">
+      <h2><span class="no">01</span> <span class="only-v1">Feed a link</span><span class="only-v2">Paste a video link</span></h2>
+      <form id="probe-form" class="feed">
+        <input id="url" type="url" required autocomplete="off" spellcheck="false"
+               placeholder="https://www.youtube.com/watch?v=…  ·  facebook.com/…/videos/…  ·  playlists work too">
+        <button type="submit" id="probe-btn"><span class="only-v1">Probe</span><span class="only-v2">Get video</span> <kbd>↵</kbd></button>
+      </form>
+      <div id="probe-out"></div>
+    </section>
+
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="queue" aria-selected="true"><span class="no">02</span> Queue <b id="c-queue">0</b></button>
+      <button role="tab" data-tab="library"><span class="no">03</span> Library <b id="c-library">0</b></button>
+      <button role="tab" data-tab="settings"><span class="no">04</span> Settings</button>
+    </nav>
+
+    <section id="tab-queue" class="panel">
+      <div class="toolbar">
+        <button class="ghost" data-bulk="pause">Pause all</button>
+        <button class="ghost" data-bulk="resume">Resume all</button>
+        <button class="ghost" data-bulk="clear">Clear failed</button>
+      </div>
+      <ol id="queue" class="rows"></ol>
+      <p class="empty" id="queue-empty">The queue is empty. Paste a link above.</p>
+    </section>
+
+    <section id="tab-library" class="panel" hidden>
+      <div class="toolbar">
+        <input id="lib-search" type="search" placeholder="Filter by title or channel…">
+        <button class="ghost" id="open-folder" data-local-only>Open folder ↗</button>
+      </div>
+      <ol id="library" class="rows"></ol>
+      <p class="empty" id="library-empty">Nothing finished yet.</p>
+    </section>
+
+    <section id="tab-settings" class="panel" hidden>
+      <form id="settings-form" class="settings">
+        <div class="folder" data-local-only>
+          <h3>Download folder</h3>
+          <div class="folder-now">
+            <svg width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" aria-hidden="true"><path d="M1.500 4.500v8h13v-7H8L6.500 3.500h-5z"/></svg>
+            <span id="folder-path"></span>
+            <button type="button" class="ghost" id="folder-choose">Choose folder…</button>
+          </div>
+          <div class="folder-quick"><small>Or use</small><span id="folder-places"></span></div>
+          <small id="folder-msg" role="status"></small>
+        </div>
+        <label>Simultaneous downloads <input name="maxConcurrent" type="number" min="1" max="8"></label>
+        <label>Connections per file <small>parallel fragments, the IDM trick</small>
+          <input name="fragments" type="number" min="1" max="16"></label>
+        <label>Speed limit <small>e.g. 2M, 500K — empty for unlimited</small>
+          <input name="rateLimit" pattern="(\d+(\.\d+)?[KMGkmg]?)?"></label>
+        <label>Default quality
+          <select name="defaultQuality">
+            <option value="best">Best available</option><option value="2160">2160p</option>
+            <option value="1080">1080p</option><option value="720">720p</option>
+            <option value="480">480p</option><option value="audio">MP3 audio</option>
+          </select></label>
+        <label data-local-only>Use cookies from <small>only used when a video needs a login: macOS may ask for keychain access then</small>
+          <select name="cookiesFromBrowser">
+            <option value="">Don't use cookies</option><option value="chrome">Chrome</option>
+            <option value="safari">Safari</option><option value="firefox">Firefox</option>
+            <option value="brave">Brave</option><option value="edge">Edge</option>
+            <option value="vivaldi">Vivaldi</option><option value="opera">Opera</option>
+          </select><small id="cookie-warn" class="warn" hidden>Couldn't read this browser's cookies, so Siphon is downloading without them. Pick the browser you're signed in to Facebook with.</small></label>
+        <p id="settings-locked" class="settings-note" hidden>Only an admin can change these settings.</p>
+        <div class="actions"><button type="submit">Save settings</button><span id="saved" hidden>Saved ✓</span></div>
+      </form>
+      <div>
+        <aside class="bookmarklet">
+          <h3>Browser button</h3>
+          <p>Drag this to your bookmarks bar. Click it on any YouTube or Facebook video page to send it to Siphon.</p>
+          <a id="bm" href="#">⤓ Siphon this</a>
+        </aside>
+        <section class="account" id="account" hidden>
+          <h3>Account</h3>
+          <p class="whoami">Logged in as <b id="me-name"></b></p>
+          <p>The browser extension needs an API token. Making a new one stops the old one working.</p>
+          <div class="row-btns">
+            <button class="ghost" id="new-token">New extension token</button>
+            <button class="ghost" id="logout">Log out</button>
+          </div>
+          <code id="token-out" hidden></code>
+          <ul class="limits" id="limits"></ul>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer>On this web page, downloads are simulated and no file is saved. Siphon saves real files when it runs on your computer. Only download videos you own or have permission to save. Siphon does not bypass DRM.</footer>
+
+  <template id="row-tpl">
+    <li class="row">
+      <span class="idx"></span>
+      <a class="thumb" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img class="base" alt="" loading="lazy" referrerpolicy="no-referrer"><img class="fill" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="dur"></span></a>
+      <div class="meta">
+        <a class="title" target="_blank" rel="noopener noreferrer"></a>
+        <p class="sub"></p>
+        <div class="bar" aria-hidden="true"></div>
+        <p class="stats"></p>
+      </div>
+      <span class="stamp"></span>
+      <div class="ops"></div>
+    </li>
+  </template>
+
+  <script src="web.js"></script>
+  <script src="app.js" type="module"></script>
 </body>
 </html>
