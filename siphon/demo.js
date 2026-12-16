@@ -14,7 +14,7 @@
   const send = (type, d) => (listeners[type] || []).forEach((f) => f({ data: JSON.stringify(d) }));
   const save = (d) => { rows.set(d.id, d); send('update', d); };
   const add = (v, quality, more = {}) => save({
-    id: next++, url: 'https://example.com/sample', extractor: 'Sample', title: v.title, uploader: v.uploader, duration: v.duration,
+    id: next++, url: v.url || 'https://example.com/sample', extractor: 'Sample', title: v.title, uploader: v.uploader, duration: v.duration,
     thumbnail: v.thumbnail, quality, status: 'queued', progress: 0, downloaded: 0, total: (v.size || 120) * MB, frag_count: 64, frag_index: 0, ...more });
   const done = (d) => save({ ...d, status: 'done', progress: 100, downloaded: d.total, speed: 0, eta: null, frag_index: 64, finished_at: new Date().toISOString().slice(0, 16).replace('T', ' ') });
 
@@ -38,10 +38,12 @@
       return settings;
     }
     if (what === 'probe') {
-      const v = samples[next % samples.length];
+      const yt = /(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|live\/|embed\/))([\w-]{11})/.exec(body.url);
+      const v = { ...samples[next % samples.length], ...(yt && { title: 'Your YouTube video', uploader: 'YouTube', thumbnail: `https://i.ytimg.com/vi/${yt[1]}/hqdefault.jpg` }) };
       const q = (id, label, part) => ({ id, label, size: v.size * part * MB });
       return { kind: 'video', url: body.url, extractor: 'Sample', ...v, qualities: [q('best', 'Best', 1.6), q('1080', '1080p', 1), q('720', '720p', 0.6), q('audio', 'MP3', 0.08)] };
     }
+    if (what === 'folder') throw new Error('This is a demo, so there is no real folder. On your computer, this opens the folder with your videos.');
     if (what === 'downloads') {
       const d = rows.get(+id);
       if (!id && method === 'POST') { body.items.forEach((v) => add(v, v.quality)); return {}; }
@@ -50,7 +52,7 @@
       else if (action === 'pause') save({ ...d, status: 'paused', speed: 0, eta: null });
       else if (action === 'resume') save({ ...d, status: 'queued' });
       else if (action === 'cancel') save({ ...d, status: 'cancelled', speed: 0, progress: 0, downloaded: 0, frag_index: 0 });
-      else if (action === 'reveal') throw new Error('On your computer, this shows the file in its folder.');
+      else if (action === 'reveal') throw new Error('This is a demo, so there is no real file. On your computer, this shows the video in its folder.');
     }
     return {};
   }
@@ -60,6 +62,13 @@
     catch (e) { return Response.json({ error: e.message }, { status: 400 }); }
   };
   window.EventSource = class { addEventListener(t, f) { (listeners[t] ||= []).push(f); } };
+
+  // The samples have no page of their own to open.
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest?.('a[href^="https://example.com"]')) return;
+    e.preventDefault();
+    alert('This is a sample. With a real link, this opens the video\'s page.');
+  });
 
   document.getElementById('demo-btn').addEventListener('click', () => {
     if (!on) {

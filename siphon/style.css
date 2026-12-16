@@ -209,3 +209,11 @@ footer { margin-top: 48px; padding-top: 10px; border-top: var(--hair); color: va
 .stamp[data-s=expired] { color: var(--mute); border-style: dotted; }
 .settings-note { grid-column: 1 / -1; margin: 0; color: var(--mute); font-size: 12px; text-transform: uppercase; }
 .settings fieldset:disabled, .settings :disabled { opacity: .6; cursor: not-allowed; }
+
+/* A play sign sits behind every picture, for when there is none. */
+a:is(.thumb, .poster) { color: inherit; text-decoration: none; overflow: hidden; }
+:is(.thumb, .poster)::before { content: ""; position: absolute; left: 50%; top: 50%; width: 18%; aspect-ratio: 1; transform: translate(-40%, -50%); background: currentColor; opacity: .45; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+html:not([data-design=v2]) :is(.thumb, .poster)::before { background: var(--paper); }
+:is(.thumb, .poster) img { position: relative; }
+:is(.thumb, .poster) img[hidden] { display: none; }
+:is(.thumb, .poster):has(img:not([hidden]))::before { display: none; }

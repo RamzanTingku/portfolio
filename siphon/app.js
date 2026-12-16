@@ -75,10 +75,17 @@ function qualityChips(qs, name) {
       <span>${esc(q.label)}<small>${q.size ? '≈ ' + bytes(q.size) : '&nbsp;'}</small></span></label>`).join('')}</div>`;
 }
 
+// Pictures come from the video's own site, which may refuse or forget them: show a play sign instead of a blank.
+document.addEventListener('error', (e) => {
+  if (!(e.target instanceof HTMLImageElement)) return;
+  e.target.dataset.failed = e.target.getAttribute('src');
+  e.target.hidden = true;
+}, true);
+
 function renderVideo(v) {
   out.innerHTML = `
     <article class="card">
-      <div class="poster">${v.thumbnail ? `<img src="${esc(v.thumbnail)}" alt="" referrerpolicy="no-referrer">` : ''}</div>
+      <a class="poster" href="${esc(v.url)}" target="_blank" rel="noopener noreferrer" aria-label="Open the video page">${v.thumbnail ? `<img src="${esc(v.thumbnail)}" alt="" referrerpolicy="no-referrer">` : ''}</a>
       <form class="body" id="grab">
         <p class="by">${esc(v.extractor)} · ${esc(v.uploader || 'unknown')} · ${clock(v.duration)}</p>
         <h3>${esc(v.title)}</h3>
@@ -165,8 +172,9 @@ function paintRow(li, d) {
   // Title/thumbnail can arrive after the row exists (one-click adds from the extension).
   for (const img of li.querySelectorAll('img')) {
     if (d.thumbnail && img.getAttribute('src') !== d.thumbnail) img.src = d.thumbnail;
-    img.hidden = !d.thumbnail;
+    img.hidden = !d.thumbnail || img.dataset.failed === d.thumbnail;
   }
+  $('.thumb', li).href = d.url;
   $('.thumb', li).style.setProperty('--p', `${d.progress}%`);
   $('.dur', li).textContent = clock(d.duration);
   $('.title', li).textContent = d.title || d.url;
@@ -263,7 +271,7 @@ function filterLibrary() {
   }
 }
 $('#lib-search').addEventListener('input', filterLibrary);
-$('#open-folder').addEventListener('click', () => api('/api/folder', { method: 'POST' }));
+$('#open-folder').addEventListener('click', () => api('/api/folder', { method: 'POST' }).catch((e) => alert(e.message)));
 
 // bulk actions
 document.querySelectorAll('[data-bulk]').forEach((b) => b.addEventListener('click', async () => {
