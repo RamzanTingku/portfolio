@@ -43,8 +43,8 @@
       const q = (id, label, part) => ({ id, label, size: v.size * part * MB });
       return { kind: 'video', url: body.url, extractor: 'Sample', ...v, qualities: [q('best', 'Best', 1.6), q('1080', '1080p', 1), q('720', '720p', 0.6), q('audio', 'MP3', 0.08)] };
     }
-    if (what === 'folder' && id === 'choose') { alert('On your computer, your Mac\'s own folder window opens here.'); return { ...settings, chosen: false }; }
-    if (what === 'folder') throw new Error('On your computer, this opens the folder with your videos.');
+    if (what === 'folder' && id === 'choose') { alert('This web page cannot open folders. The Siphon app on your Mac opens the folder window here.'); return { ...settings, chosen: false }; }
+    if (what === 'folder') throw new Error('This web page cannot open folders or save files. The Siphon app on your Mac can.');
     if (what === 'downloads') {
       const d = rows.get(+id);
       if (!id && method === 'POST') { body.items.forEach((v) => add(v, v.quality)); return {}; }
@@ -53,7 +53,7 @@
       else if (action === 'pause') save({ ...d, status: 'paused', speed: 0, eta: null });
       else if (action === 'resume') save({ ...d, status: 'queued' });
       else if (action === 'cancel') save({ ...d, status: 'cancelled', speed: 0, progress: 0, downloaded: 0, frag_index: 0 });
-      else if (action === 'reveal') throw new Error('On your computer, this shows the video in its folder.');
+      else if (action === 'reveal') throw new Error('No file was saved, because this web page only simulates downloads. The Siphon app on your Mac saves the video and opens its folder.');
     }
     return {};
   }
