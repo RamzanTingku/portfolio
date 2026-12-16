@@ -88,7 +88,7 @@
  "jobs": [
   {
    "when": "October 2023 - Present",
-   "role": "Senior Mobile Application Developer and Project Lead",
+   "role": "Senior Software Engineer and Project Lead",
    "where": "Pounce",
    "points": [
     "Build and maintain key parts of Entrez, a group of Flutter and Android apps for logistics, service providers and a marketplace.",
@@ -179,7 +179,7 @@
   ],
   [
    "Backend and APIs",
-   "Node.js, Express, NestJS, Spring Boot, PHP, Laravel, REST APIs, WebSockets, Retrofit, OkHttp"
+   "Node.js, Express, NestJS, PHP, Laravel, REST APIs, WebSockets, Retrofit, OkHttp"
   ],
   [
    "Databases",
