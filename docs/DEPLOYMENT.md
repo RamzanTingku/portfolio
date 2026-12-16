@@ -18,7 +18,7 @@ passwords, keys or private client details.
 |---|---|
 | Skills, jobs, apps and web products | `src/data.json` (the CV uses it too) |
 | Text and design | `src/index.html` |
-| Siphon's demo page | `siphon/` (its screens, with sample downloads) |
+| Siphon's page | `siphon/` (text and screenshots; the app itself is private) |
 | The CV people download | replace `Ramzan-Ullah-CV.pdf` |
 
 Don't edit `index.html` in the main folder: the build replaces it.
