@@ -1,10 +1,8 @@
 # Ramzan Ullah: portfolio
 
-- [Mobile applications](https://ramzantingku.github.io/portfolio/mobile/)
-- [Senior software engineer](https://ramzantingku.github.io/portfolio/software-engineer/)
+[ramzantingku.github.io/portfolio](https://ramzantingku.github.io/portfolio/): core skills, products, apps and experience on one page.
 
-Plain HTML and CSS. Both pages share one list of apps and jobs in `src/data.json`. To change something, edit
-`src/` and run:
+Plain HTML and CSS. To change something, edit `src/` and run:
 
 ```bash
 python3 src/build.py

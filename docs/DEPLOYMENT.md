@@ -5,9 +5,9 @@ are no settings or secrets.
 
 | | Local | Live |
 |---|---|---|
-| Start page | http://localhost:4600/ | https://ramzantingku.github.io/portfolio/ |
-| Mobile Application | http://localhost:4600/mobile/ | https://ramzantingku.github.io/portfolio/mobile/ |
-| Senior Software Engineer | http://localhost:4600/software-engineer/ | https://ramzantingku.github.io/portfolio/software-engineer/ |
+| The page | http://localhost:4600/ | https://ramzantingku.github.io/portfolio/ |
+
+The two earlier addresses, `/mobile/` and `/software-engineer/`, lead to this page.
 
 **This repository is public.** Anything you push can be read by anyone, including this file, so never commit
 passwords, keys or private client details.
@@ -16,13 +16,12 @@ passwords, keys or private client details.
 
 | To change | Edit |
 |---|---|
-| The list of apps, and your jobs (used by both sites) | `src/data.json` |
-| Text and design of the mobile site | `src/mobile.html` |
-| Text and design of the software engineer site | `src/software-engineer.html` |
-| The start page | `index.html` (edited directly) |
-| Videos and their still pictures | `software-engineer/media/` |
+| The list of apps, your jobs, and Rally's demo link (`rallyDemo`) | `src/data.json` |
+| Text and design | `src/index.html` |
+| Videos and their still pictures | `media/` |
+| The CV people download | replace `Ramzan-Ullah-CV.pdf` |
 
-Don't edit `mobile/index.html` or `software-engineer/index.html`: the build replaces them.
+Don't edit `index.html` in the main folder: the build replaces it.
 
 ## Local: see a change before it goes live
 
@@ -36,7 +35,7 @@ python3 src/build.py
 python3 -m http.server 4600 --bind 127.0.0.1
 ```
 
-Open http://localhost:4600/ and check both sites, also at phone width. `Ctrl+C` stops it.
+Open http://localhost:4600/ and check the page, also at phone width. `Ctrl+C` stops it.
 
 ## Live: publish a change
 
@@ -47,7 +46,7 @@ python3 src/build.py
 ```
 
 ```bash
-git add index.html src mobile software-engineer
+git add index.html src media mobile software-engineer Ramzan-Ullah-CV.pdf
 ```
 
 ```bash
@@ -92,4 +91,4 @@ files as they are.
 | The old version still shows | Wait a few minutes, then reload with `Cmd+Shift+R` |
 | Your change never appears | Check you ran `python3 src/build.py` before committing, and that the Actions run is green |
 | A page shows 404 | Addresses are case-sensitive, and the file must be committed |
-| A video or picture is missing | Check its name in `software-engineer/media/` matches the page exactly. GitHub refuses files over 100 MB |
+| A video or picture is missing | Check its name in `media/` matches the page exactly. GitHub refuses files over 100 MB |
