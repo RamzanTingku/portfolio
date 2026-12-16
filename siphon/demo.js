@@ -2,7 +2,7 @@
 (() => {
   const MB = 1048576, rows = new Map(), listeners = {};
   let next = 1, on = false;
-  const settings = { downloadDir: '~/Movies/Siphon', maxConcurrent: 2, fragments: 8, rateLimit: '', defaultQuality: '1080', cookiesFromBrowser: '', cookiesWorking: true };
+  const settings = { downloadDir: '~/Movies/Siphon', folder: '~/Movies/Siphon', canBrowse: true, places: [['Movies', '~/Movies/Siphon'], ['Downloads', '~/Downloads'], ['Desktop', '~/Desktop']].map(([name, path]) => ({ name, path })), maxConcurrent: 2, fragments: 8, rateLimit: '', defaultQuality: '1080', cookiesFromBrowser: '', cookiesWorking: true };
   const art = (a, b) => 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 90"><rect width="160" height="90" fill="${a}"/><circle cx="116" cy="38" r="24" fill="${b}"/><path d="M0 90 50 44l34 28 22-16 54 34z" fill="#111"/></svg>`);
   const video = (title, uploader, duration, size, a, b) => ({ title, uploader, duration, size, thumbnail: art(a, b) });
   const samples = [
@@ -34,7 +34,7 @@
     const [, , what, id, action] = path.split('/');
     if (what === 'me') return { hosted: false };
     if (what === 'settings') {
-      if (method === 'PUT') Object.assign(settings, body, { maxConcurrent: +body.maxConcurrent || 2 });
+      if (method === 'PUT') { Object.assign(settings, body); settings.maxConcurrent = +settings.maxConcurrent || 2; settings.folder = settings.downloadDir; }
       return settings;
     }
     if (what === 'probe') {
@@ -43,6 +43,7 @@
       const q = (id, label, part) => ({ id, label, size: v.size * part * MB });
       return { kind: 'video', url: body.url, extractor: 'Sample', ...v, qualities: [q('best', 'Best', 1.6), q('1080', '1080p', 1), q('720', '720p', 0.6), q('audio', 'MP3', 0.08)] };
     }
+    if (what === 'folder' && id === 'choose') { alert('This is a demo. On your computer, your Mac\'s own folder window opens here.'); return { ...settings, chosen: false }; }
     if (what === 'folder') throw new Error('This is a demo, so there is no real folder. On your computer, this opens the folder with your videos.');
     if (what === 'downloads') {
       const d = rows.get(+id);

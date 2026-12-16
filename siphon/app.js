@@ -295,10 +295,10 @@ const sform = $('#settings-form');
 function fillSettings(s) {
   for (const [k, v] of Object.entries(s)) if (sform.elements[k]) sform.elements[k].value = v;
   $('#cookie-warn').hidden = s.cookiesWorking !== false;
+  paintFolder(s);
   if (s.hosted) {
     // On a server the folder and cookies are fixed; only an admin may change the rest.
     document.querySelectorAll('[data-local-only]').forEach((el) => (el.hidden = true));
-    sform.elements.downloadDir.required = false;
     const locked = !s.canEdit;
     for (const el of sform.elements) el.disabled = locked;
     $('#settings-locked').hidden = !locked;
@@ -312,6 +312,41 @@ function fillSettings(s) {
     ].map((t) => `<li>${t}</li>`).join('');
   }
 }
+// The folder is saved as soon as it is picked; other unsaved changes on this form stay as they are.
+const fmsg = $('#folder-msg');
+function paintFolder(s) {
+  if (!s.folder) return;
+  $('#folder-path').textContent = s.folder;
+  $('#folder-places').innerHTML = s.places.map((p) =>
+    `<button type="button" class="ghost" data-dir="${esc(p.path)}" aria-pressed="${p.path === s.downloadDir}">${esc(p.name)}</button>`).join('');
+}
+async function changeFolder(request, waiting = '') {
+  const btns = document.querySelectorAll('.folder button');
+  btns.forEach((b) => (b.disabled = true));
+  fmsg.className = '';
+  fmsg.textContent = waiting;
+  try {
+    const s = await request();
+    state.settings = s;
+    paintFolder(s);
+    fmsg.textContent = s.chosen === false ? '' : 'Saved. New videos go here.';
+  } catch (err) {
+    fmsg.className = 'warn';
+    fmsg.textContent = err.message;
+  }
+  document.querySelectorAll('.folder button').forEach((b) => (b.disabled = false));
+}
+const useFolder = (downloadDir) => changeFolder(() => api('/api/settings', { method: 'PUT', body: { downloadDir } }));
+$('#folder-choose').addEventListener('click', () => {
+  if (state.settings.canBrowse) return changeFolder(() => api('/api/folder/choose', { method: 'POST' }), 'Pick a folder in the window that just opened.');
+  const dir = prompt('Full path of the folder', state.settings.downloadDir);
+  if (dir) useFolder(dir);
+});
+$('#folder-places').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-dir]');
+  if (b) useFolder(b.dataset.dir);
+});
+
 sform.addEventListener('submit', async (e) => {
   e.preventDefault();
   const f = Object.fromEntries(new FormData(sform));

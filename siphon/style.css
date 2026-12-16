@@ -158,7 +158,6 @@ select { border: var(--rule); background: #fff; padding: 6px 8px; }
 #tab-settings:not([hidden]) { display: grid; grid-template-columns: 1fr 300px; gap: 24px; align-items: start; }
 .settings { border: var(--rule); background: #fff; padding: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px 20px; }
 .settings label { display: flex; flex-direction: column; gap: 4px; font-weight: 700; text-transform: uppercase; font-size: 12px; letter-spacing: .5px; }
-.settings label:first-child { grid-column: 1 / -1; }
 .settings small { font-weight: 400; text-transform: none; color: var(--mute); letter-spacing: 0; }
 .settings .warn { color: var(--bad); font-weight: 700; }
 .settings input { border: var(--rule); padding: 8px 10px; background: var(--paper); font-weight: 400; text-transform: none; }
@@ -217,3 +216,15 @@ html:not([data-design=v2]) :is(.thumb, .poster)::before { background: var(--pape
 :is(.thumb, .poster) img { position: relative; }
 :is(.thumb, .poster) img[hidden] { display: none; }
 :is(.thumb, .poster):has(img:not([hidden]))::before { display: none; }
+
+/* Download folder: where it is now, a button to change it, and the usual places. */
+.folder { grid-column: 1 / -1; display: grid; gap: 8px; }
+.folder h3 { margin: 0; font: inherit; font-weight: 700; text-transform: uppercase; font-size: 12px; letter-spacing: .5px; }
+.folder-now { display: flex; align-items: center; gap: 12px; border: var(--rule); background: var(--paper); padding: 8px 8px 8px 12px; }
+.folder-now svg { flex: none; }
+#folder-path { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.folder-now .ghost { flex: none; }
+.folder-quick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+#folder-places { display: contents; }
+.folder .ghost[aria-pressed=true] { background: var(--ink); color: var(--paper); }
+#folder-msg:empty { display: none; }

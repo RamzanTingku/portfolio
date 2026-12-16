@@ -65,7 +65,16 @@
 
     <section id="tab-settings" class="panel" hidden>
       <form id="settings-form" class="settings">
-        <label data-local-only>Download folder <input name="downloadDir" required></label>
+        <div class="folder" data-local-only>
+          <h3>Download folder</h3>
+          <div class="folder-now">
+            <svg width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" aria-hidden="true"><path d="M1.500 4.500v8h13v-7H8L6.500 3.500h-5z"/></svg>
+            <span id="folder-path"></span>
+            <button type="button" class="ghost" id="folder-choose">Choose folder…</button>
+          </div>
+          <div class="folder-quick"><small>Or use</small><span id="folder-places"></span></div>
+          <small id="folder-msg" role="status"></small>
+        </div>
         <label>Simultaneous downloads <input name="maxConcurrent" type="number" min="1" max="8"></label>
         <label>Connections per file <small>parallel fragments, the IDM trick</small>
           <input name="fragments" type="number" min="1" max="16"></label>

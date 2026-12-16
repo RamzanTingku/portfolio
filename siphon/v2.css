@@ -141,3 +141,9 @@ html:not([data-design=v2]) .thumb .fill { display: none; }
   [data-design=v2] .stats { padding-right: 0; } [data-design=v2] .thumb .dur { font-size: 11px; right: 3px; bottom: 3px; }
 }
 @media (prefers-reduced-motion: reduce) { [data-design=v2] * { transition: none !important; animation: none !important; } }
+
+[data-design=v2] .folder h3 { text-transform: none; letter-spacing: 0; font-size: 14px; font-weight: 500; }
+[data-design=v2] .folder-now { border: 1px solid var(--edge); border-radius: 12px; background: #fff; color: var(--ink); }
+[data-design=v2] .folder-now svg { color: var(--signal); }
+[data-design=v2] .folder .ghost[aria-pressed=true] { border-color: var(--signal); background: #e8f1fa; color: var(--signal); }
+[data-design=v2] #folder-msg:not(.warn) { color: var(--signal); }
