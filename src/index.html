@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ramzan Ullah · Senior Software Engineer</title>
-<meta name="description" content="Ramzan Ullah, senior software engineer in Dhaka. Eight years of Android and Flutter apps, plus web and backend. Tap through the apps on a working phone.">
+<meta name="description" content="Ramzan Ullah, senior software engineer in Dhaka. Eight years of Android and Flutter apps, plus web and backend. Skills, experience, apps and web products.">
 <meta name="theme-color" content="#0b1020">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,38 +34,13 @@ nav .links .go{padding:8px 16px;border-radius:10px;font-weight:700}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 
 .top{background:radial-gradient(ellipse 60% 90% at 82% 30%,#24356f,transparent 70%)}
-.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center;padding:56px 0 72px}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:center;padding:84px 0 92px}
 .hero .lead{font-size:19px;color:var(--soft);margin-top:22px;max-width:34em}
-.facts{display:flex;flex-wrap:wrap;gap:18px 44px;margin:38px 0 0}
-.facts div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
-.facts dt{color:var(--soft);font-size:15px}.facts dd{margin:0;font:800 32px/1.1 var(--head);color:var(--mint)}
-
-.phonebox{justify-self:center;text-align:center}
-.hint{color:var(--soft);font-size:15px;margin-top:16px}
-.phone{position:relative;width:310px;height:620px;border-radius:50px;padding:11px;background:linear-gradient(140deg,#66759c,#1b2642 30%,#0d1424 70%,#465478);box-shadow:0 40px 80px #0009;text-align:left}
-.screen{position:relative;height:100%;border-radius:40px;overflow:hidden;background:#1a2550;isolation:isolate}
-.wall{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
-.bar{display:flex;justify-content:space-between;padding:13px 26px 0;font:700 14px var(--head)}
-.cam{position:absolute;left:50%;top:12px;width:78px;height:21px;margin-left:-39px;border-radius:12px;background:#060a14;z-index:4}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 8px;padding:24px 18px 0}
-.app{background:none;border:0;padding:0;display:grid;justify-items:center;gap:5px;font-size:13px;font-weight:500;line-height:1.2}
-.ico{width:58px;height:58px;border-radius:15px;object-fit:cover;background:#fff;display:grid;place-items:center;font:800 25px var(--head);color:#fff;transition:transform .18s}
-.app:hover .ico{transform:scale(1.08)}.app:active .ico{transform:scale(.92)}
-.app span:last-child{max-width:84px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.dock{position:absolute;inset:auto 12px 22px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:11px 6px 9px;border-radius:26px;background:#0b1226cc}
-.home{position:absolute;bottom:0;left:0;right:0;height:22px;background:none;border:0;z-index:5}
-.home i{display:block;width:108px;height:5px;border-radius:3px;background:#fff;margin:3px auto 0}.open:not([hidden])+.home i{background:#131b31}
-.open{position:absolute;inset:0;z-index:3;background:#f5f7fd;color:#131b31;padding:58px 22px 30px;display:flex;flex-direction:column;transform-origin:var(--x,50%) var(--y,50%);animation:pop .28s cubic-bezier(.2,.9,.3,1)}
-.open[hidden]{display:none}
-@keyframes pop{from{transform:scale(.2);opacity:0}}
-.open .ico{width:76px;height:76px;border-radius:20px;font-size:34px;box-shadow:0 8px 20px #131b3133}
-.open h3{font-size:25px;letter-spacing:-.02em;margin-top:14px;line-height:1.15}
-.open .kind{color:#54607d;font-size:15px}.open .did{margin-top:12px;font-size:15.5px;line-height:1.5}
-.open .tech{margin-top:10px;color:#54607d;font-size:14px}
-.open .stores{margin-top:auto;display:grid;gap:8px}
-.open .stores a{display:grid;place-items:center;min-height:44px;border-radius:12px;background:#131b31;color:#fff;font-weight:700;text-decoration:none;font-size:15px}
-.open .step{display:flex;justify-content:space-between;margin:8px 0 2px}
-.open .step button{background:none;border:0;min-height:40px;font-weight:700;color:#3346c4;font-size:15px;padding:0 4px}
+.card{padding:32px;border-radius:24px;background:linear-gradient(145deg,#1d2b50,#121b32);border:1px solid #34456d;box-shadow:0 30px 70px #0006}
+.card p{color:var(--soft)}.card .years{font:800 68px/1 var(--head);letter-spacing:-.04em;color:var(--mint);margin-bottom:8px}.years span{font-size:28px;letter-spacing:-.02em;color:var(--ink)}
+.card dl{margin:22px 0 0}.card dl div{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-top:1px solid #34456d}
+.card dt{color:var(--soft)}.card dd{margin:0;font-weight:600;text-align:right}
+.ico{width:58px;height:58px;border-radius:15px;object-fit:cover;background:#fff;display:grid;place-items:center;font:800 25px var(--head);color:#fff}
 
 section{padding:64px 0}
 .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 44px;margin-top:30px}
@@ -75,27 +50,28 @@ section{padding:64px 0}
 .chips button{min-height:44px;padding:0 17px;border-radius:22px;border:1px solid var(--line);background:none;font-weight:600}
 .chips button:hover{border-color:var(--mint)}
 .chips button[aria-pressed=true]{background:var(--mint);border-color:var(--mint);color:#08131c}
-.work{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.work{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:start}
 .work li{display:grid;grid-template-columns:58px 1fr;gap:4px 15px;padding:17px;border-radius:18px;background:var(--panel);transition:transform .18s,background .18s}
 .work li:hover{transform:translateY(-3px);background:#1a2744}.work li[hidden]{display:none}
 .work .ico{grid-row:span 2}.work h3{font-size:18px;line-height:1.25}.work small{display:block;color:var(--soft);font-size:15px;line-height:1.35;margin-top:2px}
 .work .go{display:flex;flex-wrap:wrap;gap:0 18px;font-size:15px;font-weight:700;color:var(--mint)}.work .go a{padding:8px 0;text-underline-offset:4px}
+.more{grid-column:1/-1;border-top:1px solid var(--line);margin-top:8px}.more summary{padding:10px 0 4px;cursor:pointer;font-weight:600;font-size:15px}.more summary:hover{color:var(--mint)}.more p{color:var(--soft);font-size:15.5px;line-height:1.5;margin:4px 0 6px}
 .note{color:var(--soft);font-size:15px;margin-top:20px}
-details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
+.jobs details{border-top:1px solid var(--line)}.jobs details:last-of-type{border-bottom:1px solid var(--line)}
 .jobs{margin-top:26px}
-summary{display:grid;grid-template-columns:250px 1fr 28px;gap:4px 24px;align-items:center;padding:20px 0;cursor:pointer;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary time{color:var(--mint);font-weight:600;font-size:16px}
-summary h3{font-size:19px;line-height:1.3}summary h3 span{display:block;font:500 16px "DM Sans",sans-serif;color:var(--soft)}
-summary::after{content:"+";font:600 26px/1 var(--head);color:var(--mint);text-align:center;transition:transform .2s}
-details[open] summary::after{transform:rotate(45deg)}summary:hover h3{color:var(--mint)}
-details ul{margin:0 0 24px 274px;padding-left:20px;color:var(--soft);max-width:64ch}details li{margin:5px 0}
+.jobs summary{display:grid;grid-template-columns:250px 1fr 28px;gap:4px 24px;align-items:center;padding:20px 0;cursor:pointer;list-style:none}
+.jobs summary::-webkit-details-marker{display:none}
+.jobs summary time{color:var(--mint);font-weight:600;font-size:16px}
+.jobs summary h3{font-size:19px;line-height:1.3}.jobs summary h3 span{display:block;font:500 16px "DM Sans",sans-serif;color:var(--soft)}
+.jobs summary::after{content:"+";font:600 26px/1 var(--head);color:var(--mint);text-align:center;transition:transform .2s}
+.jobs details[open] summary::after{transform:rotate(45deg)}.jobs summary:hover h3{color:var(--mint)}
+.jobs ul{margin:0 0 24px 274px;padding-left:20px;color:var(--soft);max-width:64ch}.jobs li{margin:5px 0}
 .edu{margin-top:24px;color:var(--soft)}.edu b{color:var(--ink)}
 .end{background:var(--mint);color:#08131c}.end p{margin-top:10px;font-size:18px}
 .end .wrap{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between}
 .end .btns{margin:0}.end .btn{border-color:#08131c}.end .btn.go{background:#08131c;color:#fff}
 @media(max-width:900px){.hero{grid-template-columns:1fr;gap:44px;padding-top:40px}.skills,.work{grid-template-columns:1fr 1fr}}
-@media(max-width:620px){section{padding:48px 0}.skills,.work{grid-template-columns:1fr}.skills{gap:22px}nav .links{gap:15px;font-size:15px}nav .links .go{display:none}nav .me{font-size:16px}summary{grid-template-columns:1fr 28px}summary time{grid-column:1/-1}details ul{margin-left:0}.facts{gap:18px 24px}.facts dt{font-size:14px;max-width:7em}.top{background:radial-gradient(ellipse 120% 45% at 50% 78%,#24356f,transparent 72%)}}
+@media(max-width:620px){section{padding:48px 0}.skills,.work{grid-template-columns:1fr}.skills{gap:22px}nav .links{gap:15px;font-size:15px}nav .links .go{display:none}nav .me{font-size:16px}.jobs summary{grid-template-columns:1fr 28px}.jobs summary time{grid-column:1/-1}.jobs ul{margin-left:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -107,24 +83,12 @@ details ul{margin:0 0 24px 274px;padding-left:20px;color:var(--soft);max-width:6
     <h1>I build mobile apps people use, and the web behind them.</h1>
     <p class="lead">I'm Ramzan Ullah, a senior software engineer in Dhaka. I work with Flutter, native Android, React and Node.js, from the first screen to the store release.</p>
     <div class="btns"><a class="btn go" href="Ramzan-Ullah-CV.pdf">Download my CV</a><a class="btn" href="mailto:ramzantingku@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/ramzan-ullah-7617a7402/">LinkedIn</a></div>
-    <dl class="facts"><div><dt>years of experience</dt><dd>8+</dd></div><div><dt>mobile apps</dt><dd><!--NAPPS--></dd></div><div><dt>web products</dt><dd><!--NWEB--></dd></div></dl>
   </div>
-  <div class="phonebox">
-    <div class="phone"><div class="cam"></div><div class="screen">
-      <svg class="wall" viewBox="0 0 288 598" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1b2a63"/><stop offset="1" stop-color="#7f83e0"/></linearGradient><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5f78c9"/><stop offset="1" stop-color="#162452"/></linearGradient></defs>
-        <path fill="url(#sky)" d="M0 0h288v430H0z"/><circle cx="226" cy="372" r="32" fill="#ffd9b0"/>
-        <path fill="#6a74cf" d="M0 392q46-34 92-12t92-10 104 14v60H0z"/><path fill="#34488f" d="M0 412q60-22 122-4t166-8v40H0z"/>
-        <path fill="url(#sea)" d="M0 426h288v172H0z"/><path stroke="#ffd9b0" stroke-width="4" stroke-linecap="round" opacity=".55" d="M204 440h46M214 453h28M208 466h36"/>
-        <g transform="translate(46 2)"><path fill="#0d1733" d="M44 446q44 25 104 0-12 25-52 25t-52-25"/><path fill="#7ce5c2" d="M92 444v-64q37 20 34 58z"/><path fill="#4fb898" d="M92 444v-64q12 34 6 63z"/></g>
-      </svg>
-      <div class="bar"><span id="clock">9:41</span><span>5G</span></div>
-      <div id="homescreen"><div class="grid"><!--PHONE--></div><div class="dock"><!--DOCK--></div></div>
-      <div class="open" id="open" hidden role="region" aria-live="polite" aria-label="App details"></div>
-      <button class="home" id="home" aria-label="Back to the phone's home screen"><i></i></button>
-    </div></div>
-    <p class="hint" id="hint">Tap an app to see what I did on it.</p>
-  </div>
+  <aside class="card" aria-label="At a glance">
+    <p class="years">8+ <span>years</span></p>
+    <p>building and looking after mobile apps</p>
+    <dl><div><dt>Focus</dt><dd>Flutter and Android</dd></div><div><dt>Also</dt><dd>React and Node.js</dd></div><div><dt>Now</dt><dd>Project Lead at Pounce</dd></div><div><dt>Based in</dt><dd>Dhaka, Bangladesh</dd></div></dl>
+  </aside>
 </div></div>
 
 <section id="skills"><div class="wrap">
@@ -155,39 +119,16 @@ details ul{margin:0 0 24px 274px;padding-left:20px;color:var(--soft);max-width:6
   const $ = (id) => document.getElementById(id), items = JSON.parse($('data').textContent);
   const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
   const letter = (it) => { const s = el('span', { className: 'ico', textContent: it.name[0] }); s.style.background = it.colour || '#1f8f7a'; s.setAttribute('aria-hidden', 'true'); return s; };
-  const icon = (it) => { if (!it.icon) return letter(it); const i = el('img', { className: 'ico', alt: '', referrerPolicy: 'no-referrer' }); i.onerror = () => i.replaceWith(letter(it)); i.src = it.icon; return i; };
   // App icons come from Google Play: a letter stands in when one doesn't load.
   for (const i of document.querySelectorAll('img.ico')) {
     const swap = () => i.replaceWith(letter(items.find((x) => x.name === i.dataset.name)));
     if (i.complete && !i.naturalWidth) swap(); else i.onerror = swap;
   }
 
-  const open = $('open'), home = $('homescreen'); let from;
-  const show = (n, focus) => {
-    const it = items[(n + items.length) % items.length], at = items.indexOf(it);
-    const stores = [['link', it.ios || it.icon ? 'Google Play' : 'Open the website'], ['ios', 'App Store']].filter(([k]) => it[k]);
-    const step = (label, to) => el('button', { type: 'button', textContent: label, onclick: () => show(to, label) });
-    open.replaceChildren(icon(it), el('h3', { textContent: it.name }), el('p', { className: 'kind', textContent: it.kind }), el('p', { className: 'did', textContent: it.did }), el('p', { className: 'tech', textContent: it.tech }),
-      el('div', { className: 'stores' }, ...stores.map(([k, t]) => el('a', { href: it[k], textContent: t }))), el('div', { className: 'step' }, step('Previous', at - 1), step('Next', at + 1)));
-    open.hidden = false; home.inert = true; $('hint').textContent = 'Press the bar at the bottom to go back.';
-    [...open.querySelectorAll('button')].find((b) => b.textContent === (focus || 'Next')).focus({ preventScroll: true });
-  };
-  const close = () => { if (open.hidden) return; open.hidden = true; home.inert = false; $('hint').textContent = 'Tap an app to see what I did on it.'; from?.focus({ preventScroll: true }); };
-  home.addEventListener('click', (e) => {
-    const b = e.target.closest('.app'); if (!b) return;
-    const s = open.parentElement.getBoundingClientRect(), r = b.getBoundingClientRect();
-    open.style.setProperty('--x', r.left + r.width / 2 - s.left + 'px'); open.style.setProperty('--y', r.top + r.height / 2 - s.top + 'px');
-    from = b; show(+b.dataset.n);
-  });
-  $('home').onclick = close;
-  addEventListener('keydown', (e) => e.key === 'Escape' && close());
-  const tick = () => { $('clock').textContent = new Date().toLocaleTimeString('en-GB', { hour: 'numeric', minute: '2-digit' }); };
-  tick(); setInterval(tick, 20000);
-
   const rows = [...$('list').children];
   $('chips').append(...['All', ...new Set(items.flatMap((i) => i.tags))].map((t) => {
     const hit = items.map((i) => t === 'All' || i.tags.includes(t));
-    const b = el('button', { type: 'button', textContent: `${t} ${hit.filter(Boolean).length}`, onclick: () => {
+    const b = el('button', { type: 'button', textContent: t, onclick: () => {
       rows.forEach((r, n) => (r.hidden = !hit[n]));
       for (const c of $('chips').children) c.setAttribute('aria-pressed', c === b);
     } });
