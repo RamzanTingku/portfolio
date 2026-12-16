@@ -11,7 +11,7 @@
    "tags": [
     "Flutter",
     "Native Android",
-    "Payments"
+    "Marketplace"
    ]
   },
   {
@@ -23,8 +23,7 @@
    "tech": "Flutter",
    "tags": [
     "Flutter",
-    "Payments",
-    "Maps"
+    "Ride Sharing"
    ]
   },
   {
@@ -35,7 +34,7 @@
    "tags": [
     "Flutter",
     "Native Android",
-    "Maps"
+    "Ride Sharing"
    ]
   },
   {
@@ -60,7 +59,8 @@
    "ios": "https://apps.apple.com/app/id6738626092",
    "tags": [
     "Flutter",
-    "Native Android"
+    "Native Android",
+    "Payments"
    ]
   },
   {
@@ -73,7 +73,8 @@
    "ios": "https://apps.apple.com/app/id1559703342",
    "tags": [
     "Flutter",
-    "Native Android"
+    "Native Android",
+    "Payments"
    ]
   },
   {
@@ -197,8 +198,7 @@
    "did": "Software for event agencies, from the first enquiry to the final profit: quotes, planning, vendors, invoices and payments, in English and Bangla. Includes AI help for drafting quotes and replies.",
    "tech": "TypeScript, React, Next.js, Fastify, PostgreSQL, Redis, Docker",
    "tags": [
-    "Web",
-    "Payments"
+    "Web"
    ],
    "kind": "Software for event agencies",
    "colour": "#e8662f"
